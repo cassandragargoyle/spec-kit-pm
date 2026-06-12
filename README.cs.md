@@ -301,6 +301,34 @@ spec-kit-pm:
 
 PM se stává **architektem kontextu a tím, kdo rozhoduje**
 
+### Co bude s PRINCE2 a PMBOK?
+
+**Zkompilují se, nezahodí.** Klasické metodiky slepují dvě různé věci:
+
+* **Governance invarianty** — mandát, jedna jmenovitá odpovědná osoba,
+  rozsah, change control, vlastnictví rizik, akceptace. Ty vyrůstají ze
+  smluvního práva, peněz a lidské odpovědnosti a AI je nemění: podpis na
+  akceptačním protokolu ani ručení za rozpočet nelze delegovat na model.
+  Charter a iniciační brána kitu jsou přesně tyto invarianty — PMBOK
+  charter ve strojově vymahatelné podobě.
+* **Procesní mašinerie** — fáze, ceremonie, reportovací kadence,
+  dokumenty-jako-úřadování. Tato vrstva existovala jen proto, že syntéza
+  informací byla drahá: sestavit plán trvalo dny, status report půl dne.
+  Když AI generuje plány, registry rizik a reporty za minuty, mašinerie
+  ztrácí důvod existence — a s ní i PM jako továrna na dokumenty.
+
+V praxi: baseline ustupuje kontinuálnímu replánování (plán se přegenerává
+při každé změně specifikace; změnové řízení se smrskne na úpravu specu
+plus záznam v decision logu), PM se posouvá od dispečera úkolů
+k architektovi kontextu, rozhodovateli a validátorovi, a metodiky se
+scvrknou na malou sadu vymahatelných bran — vše ostatní se generuje.
+
+Jedna poctivá výhrada: fyzické dodávky (hardware, služby, stavby) drží
+lidské tempo — dodavatelé, regulace, akceptace zákazníkem — takže tam
+klasická vrstva přežije nejdéle. U čistě softwarových projektů, kde se
+agentní stává i exekuce, se projektové řízení a vývoj slijí do jediné
+smyčky: spec → generuj → validuj.
+
 ---
 
 ## Ukázkový workflow

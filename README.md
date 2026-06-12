@@ -324,6 +324,37 @@ spec-kit-pm:
 
 The PM becomes a **context architect and decision maker**
 
+### What Happens to PRINCE2 and PMBOK?
+
+They get **compiled, not discarded**. Classical methodologies bundle two
+different things:
+
+* **Governance invariants** — mandate, a single named accountable person,
+  scope, change control, risk ownership, acceptance. These are rooted in
+  contract law, money, and human accountability, and AI does not change
+  them: a signature on an acceptance record or liability for a budget
+  cannot be delegated to a model. The kit's Charter and Initiation gate
+  are exactly these invariants — the PMBOK charter made
+  machine-enforceable.
+* **Process machinery** — phases, ceremonies, reporting cadences,
+  documents-as-paperwork. This layer existed only because synthesis was
+  expensive: assembling a plan took days, a status report half a day.
+  When AI generates plans, risk registers, and reports in minutes, the
+  machinery loses its reason to exist — and with it the PM as a document
+  factory.
+
+In practice: baselines give way to continuous re-planning (the plan is
+regenerated whenever the spec changes; change management collapses into a
+spec edit plus a decision-log entry), the PM shifts from task dispatcher
+to context architect, decision maker, and validator, and methodologies
+shrink to a small set of enforceable gates — everything else is generated.
+
+One honest caveat: physical deliveries (hardware, services, construction)
+keep human pace — suppliers, regulation, customer acceptance — so the
+classical layer survives longest there. In pure software projects, where
+execution itself becomes agentic, project management and development
+converge into a single loop: spec → generate → validate.
+
 ---
 
 ## Example Workflow
