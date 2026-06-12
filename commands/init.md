@@ -33,6 +33,14 @@ for confirmation instead.
    before asking.
 4. **Project Manager** — exactly one named person with an email.
 5. **Sponsor** — person or entity authorising the work.
+6. **Participants** — every other person known to participate in the
+   project or hold a role in it (team members, customer contacts,
+   subcontractor representatives, consultants), each with role and
+   contact (email and/or phone). Recorded in the Charter's Stakeholders
+   section per the
+   [Stakeholders convention](../templates/project/charter.md). An empty
+   answer is legal at initiation — the register is then just Sponsor and
+   PM — but the section MUST be kept current as people join or leave.
 
 ## Procedure
 
