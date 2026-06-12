@@ -1,5 +1,7 @@
 # spec-kit-pm
 
+> Česky: [README.cs.md](README.cs.md) — convenience translation; **this English file is the source of truth**.
+
 **AI-native project management specification kit for defining context, decisions, workflows, and validation in modern projects.**
 
 > **Part of [Portunix](https://github.com/cassandragargoyle/portunix).** The kit is consumed by the `portunix specpm` subcommand — the executable surface (`portunix specpm init`, `portunix specpm check`, …) lives in the Portunix repository; this repository is the source of the templates, agent instructions, and workflows the subcommand uses.
