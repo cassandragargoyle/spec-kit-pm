@@ -20,6 +20,32 @@ It is designed for the AI era, where:
 
 ---
 
+## What is Spec-Driven Project Management?
+
+Spec-Driven Project Management flips the script on traditional project
+management. For decades, the task board has been king — charters,
+specifications, and meeting minutes were scaffolding we built and then set
+aside once the tickets were written. Spec-Driven Project Management changes
+this: **the specification becomes executable**. The Project Charter, the
+project spec, and the decision log directly generate the plan, the risk
+register, the KPIs, and the status reports — rather than merely informing
+them.
+
+The division of labour is explicit:
+
+* **AI agents** read the specifications and produce the derived artifacts —
+  plans (Gantt), risk registers, reports, reviews — and keep them
+  consistent as the spec evolves.
+* **Humans** own what AI must not invent: the context (why the project
+  exists), the decisions (what trade-offs are acceptable), and the
+  validation (whether the result is actually right).
+
+When reality changes, you update the spec — not a hundred tickets — and
+regenerate the downstream artifacts. The Charter's Initiation gate keeps
+the whole chain anchored to a real mandate: no spec, no plan.
+
+---
+
 ## Core Principles
 
 * **Context over tasks**
