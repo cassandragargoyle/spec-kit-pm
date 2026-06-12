@@ -50,8 +50,9 @@ a odvozené artefakty se přegenerují. Iniciační brána Charteru drží celý
 
 Nejde o myšlenku jen pro software. Mimo software bylo projektové řízení
 vždy dokumentově řízené: smlouvy, chartery a výkazy výměr byly závazným
-zdrojem, ze kterého se plány odvozovaly (PID v PRINCE2, project charter
-v PMBOK). „Tikety na prvním místě" jsou nedávný import ze softwarové
+zdrojem, ze kterého se plány odvozovaly — project charter a iniciační
+dokumentace etablovaných metodik. „Tikety na prvním místě" jsou nedávný
+import ze softwarové
 kultury a jejich známý problém je board, který se postupně utrhne od
 smlouvy. Pro dodávky hardwaru a služeb je tedy spec-driven PM návratem
 k této tradici s jednou změnou: AI udržuje odvozené artefakty konzistentní
@@ -301,16 +302,16 @@ spec-kit-pm:
 
 PM se stává **architektem kontextu a tím, kdo rozhoduje**
 
-### Co bude s PRINCE2 a PMBOK?
+### Co bude s etablovanými metodikami projektového řízení?
 
-**Zkompilují se, nezahodí.** Klasické metodiky slepují dvě různé věci:
+**Zkompilují se, nezahodí.** Současné metodiky slepují dvě různé věci:
 
 * **Governance invarianty** — mandát, jedna jmenovitá odpovědná osoba,
   rozsah, change control, vlastnictví rizik, akceptace. Ty vyrůstají ze
   smluvního práva, peněz a lidské odpovědnosti a AI je nemění: podpis na
   akceptačním protokolu ani ručení za rozpočet nelze delegovat na model.
-  Charter a iniciační brána kitu jsou přesně tyto invarianty — PMBOK
-  charter ve strojově vymahatelné podobě.
+  Charter a iniciační brána kitu jsou přesně tyto invarianty — klasický
+  project charter ve strojově vymahatelné podobě.
 * **Procesní mašinerie** — fáze, ceremonie, reportovací kadence,
   dokumenty-jako-úřadování. Tato vrstva existovala jen proto, že syntéza
   informací byla drahá: sestavit plán trvalo dny, status report půl dne.

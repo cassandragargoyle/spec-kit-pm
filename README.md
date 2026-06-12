@@ -48,8 +48,9 @@ the whole chain anchored to a real mandate: no spec, no plan.
 
 This is not a software-only idea. Outside software, project management has
 always been document-driven: contracts, charters, and bills of quantities
-were the binding source from which plans were derived (PRINCE2's PID,
-PMBOK's project charter). Ticket-first management is a recent import from
+were the binding source from which plans were derived — the project
+charter and initiation documentation of the established methodologies.
+Ticket-first management is a recent import from
 software culture, and its known failure mode is a board that drifts away
 from the contract. For hardware and service deliveries, spec-driven PM is
 therefore a return to that tradition with one change: AI keeps the derived
@@ -324,9 +325,9 @@ spec-kit-pm:
 
 The PM becomes a **context architect and decision maker**
 
-### What Happens to PRINCE2 and PMBOK?
+### What Happens to Established PM Methodologies?
 
-They get **compiled, not discarded**. Classical methodologies bundle two
+They get **compiled, not discarded**. The current methodologies bundle two
 different things:
 
 * **Governance invariants** — mandate, a single named accountable person,
@@ -334,7 +335,7 @@ different things:
   contract law, money, and human accountability, and AI does not change
   them: a signature on an acceptance record or liability for a budget
   cannot be delegated to a model. The kit's Charter and Initiation gate
-  are exactly these invariants — the PMBOK charter made
+  are exactly these invariants — the classical project charter made
   machine-enforceable.
 * **Process machinery** — phases, ceremonies, reporting cadences,
   documents-as-paperwork. This layer existed only because synthesis was
