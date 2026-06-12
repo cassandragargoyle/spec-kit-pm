@@ -18,15 +18,17 @@ The Initiation gate is enforced mechanically by the [PM agent preflight](../agen
 2. **Allocate a Project ID.** Per the adopting org's naming rule (default suggestion: `<ORG>-<YYYY>-<NNN>` or contract-derived). The ID MUST be stable and unique within the org.
 3. **Draft the Charter.** Copy [`templates/project/charter.md`](../templates/project/charter.md) to `specs/project/<project-id>/project.md`. Fill mandatory fields. Set `status: draft`.
 4. **Assign a single named Project Manager.** Exactly one person with an email. OPTIONALLY assign a Deputy for unavailability cover (not a co-owner).
-5. **Sponsor sign-off.** The Sponsor reviews the Charter. On approval, change `status` to `active` and bump `updated`. Commit.
-6. **Create the artifact directory.** `specs/project/<project-id>/` with `project.md` (the Charter) committed.
-7. **Initiation gate satisfied.** From this point the iterative loop may begin: `/specpm.spec`, `/specpm.plan`, `/specpm.risks`, `/specpm.review`, `/specpm.report`.
+5. **Record project participants.** List every person who participates in the project or holds a role in it — Sponsor, PM, team members, customer contacts, subcontractor representatives, consultants — in the Charter's **Stakeholders** section (name, role, contact; `Side` column per the [Stakeholders convention](../templates/project/charter.md)). The register MUST be kept current for the project's lifetime: when people join or leave, update the table and bump `updated`.
+6. **Sponsor sign-off.** The Sponsor reviews the Charter. On approval, change `status` to `active` and bump `updated`. Commit.
+7. **Create the artifact directory.** `specs/project/<project-id>/` with `project.md` (the Charter) committed.
+8. **Initiation gate satisfied.** From this point the iterative loop may begin: `/specpm.spec`, `/specpm.plan`, `/specpm.risks`, `/specpm.review`, `/specpm.report`.
 
 ## Inputs
 
 - Source authority document (contract, mandate, board minutes, etc.)
 - Adopting org's Project ID rule (from the org profile)
 - Named Project Manager and Sponsor
+- Known project participants (team members, customer contacts, subcontractor representatives, consultants) with roles and contacts
 
 ## Outputs
 

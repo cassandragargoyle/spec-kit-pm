@@ -40,14 +40,16 @@ Every Charter MUST contain, at minimum:
 2. **Scope** — explicit `In scope` and `Out of scope` lists.
 3. **Constraints** — budget, deadline, regulatory, personnel, technical.
 4. **Success criteria** — measurable.
+5. **Stakeholders** — the project's people register (see convention below).
 
 Optional but recommended:
 
-- **Stakeholders** — table of name, role, contact.
 - **Risks summary** — top 3-5 risks (the full register lives in `risks.md`).
 - **Open questions** — for sponsor sign-off.
 
-**Stakeholders convention.** When `authoring_party` is `customer` or `supplier`, the Stakeholders table MUST clearly distinguish "our Party" (the authoring Party) from the counterparty — typically by adding a `Side` column or by grouping rows by side. Sponsor and Project Manager SHOULD be drawn from the authoring Party; the kit does not enforce this mechanically, but Charters that violate the convention SHOULD be flagged for review.
+**Stakeholders convention.** The Stakeholders section is the project's **people register**: every person who participates in the project or holds a role in it MUST be listed — not only Sponsor and Project Manager, but also team members, customer contacts, subcontractor representatives, consultants, and any other named participant. Each row records at minimum name, role, and contact (email and/or phone). The table MUST be kept current as people join or leave the project; update it (and bump `updated`) whenever the cast changes.
+
+When `authoring_party` is `customer` or `supplier`, the table MUST clearly distinguish "our Party" (the authoring Party) from the counterparty — typically by adding a `Side` column or by grouping rows by side. Sides are not limited to the two contract Parties: third parties such as subcontractors get their own side label naming the organisation, e.g. `Subcontractor (<company>)`. Sponsor and Project Manager SHOULD be drawn from the authoring Party; the kit does not enforce this mechanically, but Charters that violate the convention SHOULD be flagged for review.
 
 ## Template
 
@@ -105,13 +107,17 @@ artifact_directory: specs/project/<project-id>/
 
 ## Stakeholders
 
-<!-- If `authoring_party` is `customer` or `supplier`, add a `Side` column distinguishing
-     "our Party" (the authoring Party) from the counterparty. -->
+<!-- People register: list EVERY person participating in or holding a role in the project
+     (Sponsor, PM, team members, customer contacts, subcontractor representatives,
+     consultants). If `authoring_party` is `customer` or `supplier`, add a `Side` column
+     distinguishing "our Party" (the authoring Party) from the counterparty; third parties
+     such as subcontractors get their own side label, e.g. `Subcontractor (<company>)`. -->
 
-|Name|Role|Contact|
-|---|---|---|
-|<…>|<Sponsor>|<…>|
-|<…>|<Project Manager>|<…>|
+| Side | Name | Role | Contact |
+| --- | --- | --- | --- |
+| <…> | <…> | <Sponsor> | <…> |
+| <…> | <…> | <Project Manager> | <…> |
+| <…> | <…> | <Team member / participant> | <…> |
 
 ## Open questions
 
@@ -170,6 +176,15 @@ Cut time-to-first-value for new B2B customers from 14 days to under 3 days by 20
 - Median onboarding time for new B2B customers ≤ 3 days (P50)
 - 90 % of new accounts active within 7 days
 - Zero regressions in existing self-service signup conversion rate
+
+## Stakeholders
+
+| Name | Role | Contact |
+| --- | --- | --- |
+| Acme VP of Customer Success | Sponsor | vp.cs@acme.example |
+| Jane Doe | Project Manager | jane.doe@acme.example |
+| Sam Builder | Engineer | sam.builder@acme.example |
+| Kim Designer | Designer (0.5 FTE) | kim.designer@acme.example |
 ```
 
 ### Customer-side (bilateral contract)
