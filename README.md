@@ -46,6 +46,18 @@ When reality changes, you update the spec — not a hundred tickets — and
 regenerate the downstream artifacts. The Charter's Initiation gate keeps
 the whole chain anchored to a real mandate: no spec, no plan.
 
+This is not a software-only idea. Outside software, project management has
+always been document-driven: contracts, charters, and bills of quantities
+were the binding source from which plans were derived (PRINCE2's PID,
+PMBOK's project charter). Ticket-first management is a recent import from
+software culture, and its known failure mode is a board that drifts away
+from the contract. For hardware and service deliveries, spec-driven PM is
+therefore a return to that tradition with one change: AI keeps the derived
+artifacts consistent with the specification. Mind the limit, though — in
+non-software projects "executable" means the spec generates the
+*management* artifacts; the delivery itself remains physical work,
+validated by humans through acceptance records.
+
 ---
 
 ## Core Principles

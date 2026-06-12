@@ -48,6 +48,18 @@ Když se realita změní, aktualizujete specifikaci — ne stovku tiketů —
 a odvozené artefakty se přegenerují. Iniciační brána Charteru drží celý
 řetězec ukotvený ke skutečnému mandátu: bez specifikace není plán.
 
+Nejde o myšlenku jen pro software. Mimo software bylo projektové řízení
+vždy dokumentově řízené: smlouvy, chartery a výkazy výměr byly závazným
+zdrojem, ze kterého se plány odvozovaly (PID v PRINCE2, project charter
+v PMBOK). „Tikety na prvním místě" jsou nedávný import ze softwarové
+kultury a jejich známý problém je board, který se postupně utrhne od
+smlouvy. Pro dodávky hardwaru a služeb je tedy spec-driven PM návratem
+k této tradici s jednou změnou: AI udržuje odvozené artefakty konzistentní
+se specifikací. Pozor ale na hranici — u ne-softwarových projektů
+„vykonatelná" znamená, že specifikace generuje *řídicí* artefakty;
+dodávka samotná zůstává fyzickou prací, kterou validují lidé
+akceptačními protokoly.
+
 ---
 
 ## Základní principy
