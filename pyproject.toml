@@ -1,0 +1,52 @@
+[project]
+name = "specpm-cli"
+version = "0.1.0"
+description = "Spec-driven project management kit and its command line tool specpm"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "rich>=13",
+    "typer>=0.24",
+]
+
+[project.urls]
+Repository = "https://github.com/CassandraGargoyle/spec-kit-pm"
+
+[project.scripts]
+specpm = "specify_cli:main"
+
+[dependency-groups]
+# the reference scripts declare their own dependencies in their headers; here they serve the tests,
+# which need Python 3.13 like the scripts
+dev = [
+    "extract-msg>=0.56.0",
+    "jsonschema>=4.23",
+    "pytest>=8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/specify_cli"]
+
+# Kit files for an installed specpm, the same list as KIT_ITEMS in _assets.py
+[tool.hatch.build.targets.wheel.force-include]
+"agents" = "specify_cli/core_pack/agents"
+"commands" = "specify_cli/core_pack/commands"
+"contracts" = "specify_cli/core_pack/contracts"
+"principles" = "specify_cli/core_pack/principles"
+"profiles" = "specify_cli/core_pack/profiles"
+"scripts" = "specify_cli/core_pack/scripts"
+"templates" = "specify_cli/core_pack/templates"
+"workflows" = "specify_cli/core_pack/workflows"
+"CLAUDE.md" = "specify_cli/core_pack/CLAUDE.md"
+"LICENSE" = "specify_cli/core_pack/LICENSE"
+"README.cs.md" = "specify_cli/core_pack/README.cs.md"
+"README.md" = "specify_cli/core_pack/README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts/python", "src"]

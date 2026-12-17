@@ -2,3 +2,9 @@
 # Per-developer Display Language). Contains name, email, organisation, and
 # optionally a default authoring_party — never commit.
 CLAUDE.local.md
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
