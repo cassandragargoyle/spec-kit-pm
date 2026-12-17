@@ -1,0 +1,33 @@
+{
+  "id": "cpm",
+  "name": "CPM (Critical Path Method)",
+  "aliases": [
+    "critical path"
+  ],
+  "type": "technique",
+  "category": "scheduling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Finding the longest chain of dependent activities, which sets the shortest possible duration of the project.",
+  "applicablePhases": [
+    "planning",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "wbs",
+    "pert",
+    "monte-carlo"
+  ],
+  "artifacts": [
+    "gantt.md"
+  ],
+  "source": {
+    "owner": "Developed by Morgan R. Walker and James E. Kelley (1950s)",
+    "title": "Critical Path Method"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

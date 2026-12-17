@@ -129,6 +129,12 @@ Celý postup je v dokumentu [Gradual adoption](workflows/gradual-adoption.md), k
   * [AI-Dominant Project](principles/ai-dominant.cs.md) (koncept) — Vymezení → Data → Průkaz → Vybudování → Zavedení → Provoz
   * Při zakládání projektu o ně stačí říct běžnou větou: *„chci AI projekt a Copy & Adapt, protože podobný už byl realizován v …“*
 
+* **[Znalostní báze](body-of-knowledge/README.cs.md) a [profily projektů](project-profiles/README.cs.md)**
+
+  * Katalog standardů, metodik, frameworků, přístupů a technik projektového řízení, jeden modul na položku se strojově čitelným manifestem
+  * Jen vlastní stručné popisy: licencované zdroje (ISO, PRINCE2, PMBOK, …) jsou jmenovány s licencí a způsobem získání, nikdy kopírovány
+  * Profily projektů skládají moduly podle identifikátoru — např. [AI Innovation Project](project-profiles/ai-innovation/README.md): ISO 21502 + PRINCE2 + CRISP-DM + Stage-Gate + Scrum + Lean Startup + RACI, Pre-mortem, WBS, MoSCoW
+
 * **Instrukce pro AI agenty**
 
   * PM agent
@@ -151,7 +157,7 @@ Celý postup je v dokumentu [Gradual adoption](workflows/gradual-adoption.md), k
 
   * [Nástroje](scripts/README.md) pro zdroje, korespondenci a pravidla metodik
 
-* **Profily (volitelné)**
+* **Profily organizací (volitelné)**
 
   * Firemní customizace
   * Oborová rozšíření
@@ -173,6 +179,8 @@ spec-kit-pm/
     sources/
     methodology/
   principles/
+  body-of-knowledge/
+  project-profiles/
   contracts/
   agents/
     pm.md
@@ -244,7 +252,7 @@ Do existujícího repozitáře kit přidáte tak, že v něm místo `init my-pro
 * **Jako git submodule (A)**, pro připnutí a synchronizaci verze: `git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec`, pak `specpm init . --integration claude`; samotný submodul se nikdy nezmění
 * **Offline (A):** balíček sestavte příkazem `uv build` a nainstalujte vzniklý wheel; obsahuje celý kit. Závislosti musí dodat váš interní index balíčků.
 * **Offline nebo z forku (B):** `portunix specpm init my-project --integration claude --source <absolutní cesta ke kitu>`
-* **Ručně:** zkopírujte `templates/`, `principles/`, `contracts/`, `agents/`, `commands/` a `workflows/` do `.pm-spec/` a adaptér napište podle [`commands/README.md`](commands/README.md)
+* **Ručně:** zkopírujte `templates/`, `principles/`, `body-of-knowledge/`, `project-profiles/`, `contracts/`, `agents/`, `commands/` a `workflows/` do `.pm-spec/` a adaptér napište podle [`commands/README.md`](commands/README.md)
 
 ---
 
@@ -302,7 +310,17 @@ Příkaz **`/specpm.plan`** převede specifikaci na akční plán — úkoly, mi
 
 ---
 
-## Profily (firemní customizace)
+## Znalostní báze a profily projektů
+
+Projekt nemusí jít podle jedné metodiky. [Znalostní báze](body-of-knowledge/README.cs.md) katalogizuje metody, ze kterých projekt vybírá; [profil projektu](project-profiles/README.cs.md) skládá kombinaci, kterou používá určitý druh projektu, a Charter ho jmenuje v `project_profile`. PM agent pak plánuje brány profilu a používá instrukce jeho modulů.
+
+Kit nekopíruje licencované zdroje: modul popisuje svou položku vlastními slovy kitu a uvádí, kde a jak zdroj získat.
+
+---
+
+## Profily organizací (firemní customizace)
+
+Profil organizace není profil projektu: přizpůsobuje kit jedné organizaci, kdežto profil projektu skládá metody pro jeden druh projektu.
 
 Kit lze rozšířit firemními profily:
 

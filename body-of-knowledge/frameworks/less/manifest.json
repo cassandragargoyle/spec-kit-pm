@@ -1,0 +1,27 @@
+{
+  "id": "less",
+  "name": "LeSS (Large-Scale Scrum)",
+  "type": "framework",
+  "category": "scaling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Scrum applied to many teams working on one product, with one Product Owner and one Product Backlog.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "scrum"
+  ],
+  "source": {
+    "owner": "Craig Larman and Bas Vodde",
+    "title": "Large-Scale Scrum (LeSS)",
+    "url": "https://less.works/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The rules and guides can be read at the source; the books are sold by their publisher."
+  },
+  "access": "Read the rules on the LeSS website."
+}

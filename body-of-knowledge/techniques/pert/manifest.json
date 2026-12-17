@@ -1,0 +1,32 @@
+{
+  "id": "pert",
+  "name": "PERT (Program Evaluation and Review Technique)",
+  "aliases": [
+    "three-point estimation"
+  ],
+  "type": "technique",
+  "category": "estimation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Estimating the duration of an activity from optimistic, most likely and pessimistic estimates, and the uncertainty of the whole schedule from them.",
+  "applicablePhases": [
+    "planning"
+  ],
+  "compatibleWith": [
+    "cpm",
+    "wbs",
+    "monte-carlo"
+  ],
+  "artifacts": [
+    "gantt.md"
+  ],
+  "source": {
+    "owner": "Developed for the US Navy (1950s)",
+    "title": "Program Evaluation and Review Technique"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

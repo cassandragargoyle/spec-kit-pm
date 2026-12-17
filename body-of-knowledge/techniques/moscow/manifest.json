@@ -1,0 +1,35 @@
+{
+  "id": "moscow",
+  "name": "MoSCoW Prioritisation",
+  "aliases": [
+    "moscow method"
+  ],
+  "type": "technique",
+  "category": "prioritisation",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "Sorting requirements into Must have, Should have, Could have and Won't have this time, so that a fixed time or budget always delivers the essentials.",
+  "applicablePhases": [
+    "discovery",
+    "planning",
+    "execution"
+  ],
+  "compatibleWith": [
+    "dsdm",
+    "scrum",
+    "prince2-agile",
+    "wbs"
+  ],
+  "artifacts": [
+    "spec.md"
+  ],
+  "source": {
+    "owner": "Dai Clegg; part of DSDM",
+    "title": "MoSCoW prioritisation"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions, for example in the DSDM handbook."
+}

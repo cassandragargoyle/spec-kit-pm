@@ -32,6 +32,7 @@ The Charter is the **Initiation gate** for every project. It is enforced by the 
 | `authoring_party` | yes | enum | One of `customer`, `supplier`, `internal`, `joint`. Identifies which side of the `source_authority` is authoring this Charter. For single-organisation projects (no counterparty) use `internal`. |
 | `adoption_stage` | no | enum | One of `anchored`, `traceable`, `spec-led`, `spec-driven`; default `spec-driven`. Says whether the task board or the specification leads — see [Gradual adoption](../../workflows/gradual-adoption.md). |
 | `principles` | no | list | Identifiers of the [project principles](../../principles/README.md) the project commits to, e.g. `[copy-and-adapt]`. |
+| `project_profile` | no | string | Identifier of the [project profile](../../project-profiles/README.md) that composes the methods of the project, e.g. `ai-innovation`. One profile per project. |
 | `created` | yes | ISO date | `YYYY-MM-DD`. |
 | `updated` | yes | ISO date | `YYYY-MM-DD`. Bumped on every Charter edit. |
 | `artifact_directory` | yes | string | Repo-relative path. By convention `specs/project/<project_id>/`. |
@@ -51,6 +52,7 @@ Optional but recommended:
 - **Risks summary** — top 3-5 risks (the full register lives in `risks.md`).
 - **Open questions** — for sponsor sign-off.
 - **Principles** — why each principle in `principles` was chosen. REQUIRED when the field is used.
+- **Project profile** — why the profile in `project_profile` was chosen, and which of its modules or gates the project leaves out. REQUIRED when the field is used.
 - **Specification** — link to `spec.md` when the project has a separate [specification](specification.md).
 - **Existing management** — where the task board and the current plan are. REQUIRED when `adoption_stage` is `anchored` or `traceable`.
 

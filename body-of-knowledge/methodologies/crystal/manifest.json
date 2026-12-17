@@ -1,0 +1,28 @@
+{
+  "id": "crystal",
+  "name": "Crystal",
+  "aliases": [
+    "crystal clear"
+  ],
+  "type": "methodology",
+  "category": "software-development",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A family of agile methods that adapts the way of working to the size of the team and the criticality of the system.",
+  "applicablePhases": [
+    "planning",
+    "execution"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "source": {
+    "owner": "Alistair Cockburn",
+    "title": "Crystal Clear: A Human-Powered Methodology for Small Teams"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The defining book is copyrighted and sold by its publisher; the practice itself is widely described."
+  },
+  "access": "Buy the book; the author publishes articles about the method."
+}

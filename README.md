@@ -128,6 +128,12 @@ The whole procedure is in [Gradual adoption](workflows/gradual-adoption.md), wit
   * [AI-Dominant Project](principles/ai-dominant.md) (draft) — Frame → Data → Prove → Build → Introduce → Operate
   * Ask for them in plain words when starting a project: *“an AI project, and Copy & Adapt, because a similar one was delivered in …”*
 
+* **[Body of knowledge](body-of-knowledge/README.md) and [project profiles](project-profiles/README.md)**
+
+  * A catalogue of standards, methodologies, frameworks, approaches and techniques of project management, one module per item with a machine-readable manifest
+  * Own short descriptions only: licensed sources (ISO, PRINCE2, PMBOK, …) are named with their licence and how to obtain them, never copied
+  * Project profiles compose modules by identifier — for example [AI Innovation Project](project-profiles/ai-innovation/README.md): ISO 21502 + PRINCE2 + CRISP-DM + Stage-Gate + Scrum + Lean Startup + RACI, Pre-mortem, WBS, MoSCoW
+
 * **AI Agent Instructions**
 
   * PM agent
@@ -150,7 +156,7 @@ The whole procedure is in [Gradual adoption](workflows/gradual-adoption.md), wit
 
   * [Tools](scripts/README.md) for sources, correspondence, and methodology rules
 
-* **Profiles (optional)**
+* **Organisation profiles (optional)**
 
   * Company-specific customization
   * Industry-specific extensions
@@ -172,6 +178,8 @@ spec-kit-pm/
     sources/
     methodology/
   principles/
+  body-of-knowledge/
+  project-profiles/
   contracts/
   agents/
     pm.md
@@ -243,7 +251,7 @@ To add the kit to an existing repository, run `init .` inside it instead of `ini
 * **As a git submodule (A)**, to pin and sync the kit: `git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec`, then `specpm init . --integration claude`; the submodule itself is never changed
 * **Offline (A):** build the package with `uv build` and install the resulting wheel; it contains the whole kit. Its dependencies must come from your internal package index.
 * **Offline or from a fork (B):** `portunix specpm init my-project --integration claude --source <absolute path to the kit>`
-* **By hand:** copy `templates/`, `principles/`, `contracts/`, `agents/`, `commands/`, and `workflows/` to `.pm-spec/` and write the adapter according to [`commands/README.md`](commands/README.md)
+* **By hand:** copy `templates/`, `principles/`, `body-of-knowledge/`, `project-profiles/`, `contracts/`, `agents/`, `commands/`, and `workflows/` to `.pm-spec/` and write the adapter according to [`commands/README.md`](commands/README.md)
 
 ---
 
@@ -318,7 +326,17 @@ Use **`/specpm.report`** to generate stakeholder-ready progress reports, then lo
 
 ---
 
-## Profiles (Company Customization)
+## Body of Knowledge and Project Profiles
+
+A project does not have to follow one methodology. The [body of knowledge](body-of-knowledge/README.md) catalogues the methods a project chooses from; a [project profile](project-profiles/README.md) composes the combination one kind of project uses, and the Charter names it in `project_profile`. The PM agent then plans the gates of the profile and uses the instructions of its modules.
+
+The kit does not copy licensed sources: a module describes its item in the kit's own words and says where and how to obtain the source.
+
+---
+
+## Organisation Profiles (Company Customization)
+
+An organisation profile is not a project profile: it customizes the kit for one organisation, while a project profile composes methods for one kind of project.
 
 You can extend **spec-kit-pm** with company-specific profiles:
 

@@ -1,0 +1,34 @@
+{
+  "id": "tdsp",
+  "name": "TDSP (Team Data Science Process)",
+  "aliases": [
+    "team data science process"
+  ],
+  "type": "methodology",
+  "category": "data-science",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A team process for delivering data science projects: lifecycle stages, roles and a standard project structure.",
+  "applicablePhases": [
+    "discovery",
+    "planning",
+    "execution"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "crisp-dm",
+    "scrum"
+  ],
+  "source": {
+    "owner": "Microsoft",
+    "title": "Team Data Science Process",
+    "url": "https://learn.microsoft.com/azure/architecture/data-science-process/overview"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "Published as free documentation; copyright stays with Microsoft."
+  },
+  "access": "Read the documentation on Microsoft Learn."
+}

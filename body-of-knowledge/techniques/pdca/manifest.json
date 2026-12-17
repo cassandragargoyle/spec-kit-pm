@@ -1,0 +1,30 @@
+{
+  "id": "pdca",
+  "name": "PDCA (Plan-Do-Check-Act)",
+  "aliases": [
+    "deming cycle",
+    "pdsa"
+  ],
+  "type": "technique",
+  "category": "continuous-improvement",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A cycle of continuous improvement: plan a change, do it on a small scale, check the result and act on what was learned.",
+  "applicablePhases": [
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "lean",
+    "six-sigma-dmaic"
+  ],
+  "source": {
+    "owner": "Walter A. Shewhart and W. Edwards Deming",
+    "title": "Plan-Do-Check-Act cycle"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

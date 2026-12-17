@@ -1,0 +1,30 @@
+{
+  "id": "scrum-at-scale",
+  "name": "Scrum@Scale",
+  "aliases": [
+    "scrum at scale"
+  ],
+  "type": "framework",
+  "category": "scaling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A framework for scaling Scrum by connecting teams into a network of teams with a scaled product owner and scrum master cycle.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "scrum"
+  ],
+  "source": {
+    "owner": "Jeff Sutherland (Scrum Inc.)",
+    "title": "The Scrum@Scale Guide",
+    "url": "https://www.scrumatscale.com/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The guide can be read at the source; check its licence there before reusing any text."
+  },
+  "access": "Read the Scrum@Scale Guide on its website."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "iso-21502",
+  "name": "ISO 21502",
+  "type": "standard",
+  "category": "project",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Guidance on managing a single project: the practices an organisation should have in place, from pre-project activities to closing.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "pmbok-guide",
+    "pmi-standard-for-project-management"
+  ],
+  "source": {
+    "owner": "ISO (International Organization for Standardization)",
+    "title": "ISO 21502 Project, programme and portfolio management — Guidance on project management",
+    "url": "https://www.iso.org/search.html?q=ISO%2021502"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by ISO; the text must not be copied or shared. Every reader needs a licensed copy."
+  },
+  "access": "Buy it from the ISO store or from the national standards body of your country."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/project-profile.schema.json",
+  "title": "ProjectProfile",
+  "description": "Manifest of a project profile, project-profiles/<id>/manifest.json: the modules of the body of knowledge a project composes, by identifier. Meaning and rules: project-profiles/README.md",
+  "type": "object",
+  "required": ["id", "name", "version", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "#/$defs/id", "description": "The name of the profile directory" },
+    "name": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$" },
+    "summary": { "type": "string", "minLength": 1 },
+    "principles": { "$ref": "#/$defs/ids", "description": "Project principles (principles/<id>.md) the profile proposes for the Charter" },
+    "standards": { "$ref": "#/$defs/ids" },
+    "methodologies": { "$ref": "#/$defs/ids" },
+    "frameworks": { "$ref": "#/$defs/ids" },
+    "approaches": { "$ref": "#/$defs/ids" },
+    "techniques": { "$ref": "#/$defs/ids" },
+    "tools": { "$ref": "#/$defs/ids" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "ids": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true }
+  }
+}

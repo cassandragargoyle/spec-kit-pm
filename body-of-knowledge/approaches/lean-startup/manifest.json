@@ -1,0 +1,33 @@
+{
+  "id": "lean-startup",
+  "name": "Lean Startup",
+  "type": "approach",
+  "category": "innovation",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "Validating business hypotheses by experiments: build a minimum viable product, measure what customers do, learn, and then persevere or pivot.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "execution"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "stage-gate",
+    "scrum",
+    "design-thinking",
+    "discovery-driven-planning",
+    "crisp-dm"
+  ],
+  "source": {
+    "owner": "Eric Ries",
+    "title": "The Lean Startup"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The defining book is copyrighted and sold by its publisher; the practice itself is widely described."
+  },
+  "access": "Buy the book; many free descriptions of the Build-Measure-Learn loop exist."
+}

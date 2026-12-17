@@ -1,0 +1,31 @@
+{
+  "id": "six-sigma-dmaic",
+  "name": "Six Sigma / DMAIC",
+  "aliases": [
+    "six sigma",
+    "dmaic"
+  ],
+  "type": "methodology",
+  "category": "process-improvement",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A data-driven method for improving processes in five steps (Define, Measure, Analyze, Improve, Control), aimed at reducing variation and defects.",
+  "applicablePhases": [
+    "discovery",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "lean",
+    "pdca"
+  ],
+  "source": {
+    "owner": "Originated at Motorola; described by many bodies of knowledge",
+    "title": "Six Sigma and DMAIC"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions or a body of knowledge of a certification body."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "kanban",
+  "name": "Kanban",
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Optimising the flow of work: visualise it on a board, limit the work in progress and improve the flow step by step.",
+  "applicablePhases": [
+    "execution",
+    "monitoring"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "lean",
+    "scrumban",
+    "prince2-agile"
+  ],
+  "source": {
+    "owner": "Toyota Production System; adapted for knowledge work by David J. Anderson",
+    "title": "Kanban"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; the books are sold by their publishers."
+}

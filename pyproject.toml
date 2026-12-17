@@ -35,10 +35,12 @@ packages = ["src/specify_cli"]
 # Kit files for an installed specpm, the same list as KIT_ITEMS in _assets.py
 [tool.hatch.build.targets.wheel.force-include]
 "agents" = "specify_cli/core_pack/agents"
+"body-of-knowledge" = "specify_cli/core_pack/body-of-knowledge"
 "commands" = "specify_cli/core_pack/commands"
 "contracts" = "specify_cli/core_pack/contracts"
 "principles" = "specify_cli/core_pack/principles"
 "profiles" = "specify_cli/core_pack/profiles"
+"project-profiles" = "specify_cli/core_pack/project-profiles"
 "scripts" = "specify_cli/core_pack/scripts"
 "templates" = "specify_cli/core_pack/templates"
 "workflows" = "specify_cli/core_pack/workflows"

@@ -1,0 +1,29 @@
+{
+  "id": "scrumban",
+  "name": "Scrumban",
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Combining Scrum and Kanban: Scrum events and roles where useful, with a pull-based flow and limits on work in progress.",
+  "applicablePhases": [
+    "execution",
+    "monitoring"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "kanban"
+  ],
+  "source": {
+    "owner": "Corey Ladas",
+    "title": "Scrumban: Essays on Kanban Systems for Lean Software Development"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; the book is sold by its publisher."
+}

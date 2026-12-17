@@ -1,0 +1,34 @@
+{
+  "id": "dsdm",
+  "name": "DSDM (Agile Project Framework)",
+  "type": "methodology",
+  "category": "project-management",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "An agile project method that fixes time, cost and quality and varies the delivered features, with timeboxes and MoSCoW prioritisation.",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "moscow",
+    "scrum",
+    "prince2"
+  ],
+  "source": {
+    "owner": "Agile Business Consortium",
+    "title": "DSDM Agile Project Framework",
+    "url": "https://www.agilebusiness.org/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The handbook can be read at the source; copyright stays with the Agile Business Consortium."
+  },
+  "access": "Read the handbook on the website of the Agile Business Consortium."
+}

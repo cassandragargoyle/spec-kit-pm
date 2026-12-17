@@ -1,0 +1,34 @@
+{
+  "id": "pmi-standard-for-project-management",
+  "name": "PMI – The Standard for Project Management",
+  "aliases": [
+    "pmi standard"
+  ],
+  "type": "standard",
+  "category": "principles",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Describes project management through principles of good practice and a system for delivering value; published together with the PMBOK Guide.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "pmbok-guide",
+    "iso-21502"
+  ],
+  "source": {
+    "owner": "PMI (Project Management Institute)",
+    "title": "The Standard for Project Management",
+    "url": "https://www.pmi.org/standards/pmbok"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by PMI; the text must not be copied. PMI members can download a digital copy as a member benefit; check the current terms at the source."
+  },
+  "access": "Buy the book from PMI or a bookseller, or download it as a PMI member."
+}

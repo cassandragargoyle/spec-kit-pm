@@ -1,0 +1,30 @@
+{
+  "id": "discovery-driven-planning",
+  "name": "Discovery-Driven Planning",
+  "type": "approach",
+  "category": "innovation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Planning a venture by its assumptions: state what must be true for success, test the riskiest assumptions first and replan at checkpoints.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "lean-startup",
+    "stage-gate"
+  ],
+  "source": {
+    "owner": "Rita Gunther McGrath and Ian C. MacMillan",
+    "title": "Discovery-Driven Planning (Harvard Business Review, 1995)"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The article and books are copyrighted and sold by their publishers."
+  },
+  "access": "Buy the article from Harvard Business Review or the books by the authors."
+}

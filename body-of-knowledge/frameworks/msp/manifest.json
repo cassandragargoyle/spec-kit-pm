@@ -1,0 +1,37 @@
+{
+  "id": "msp",
+  "name": "MSP (Managing Successful Programmes)",
+  "aliases": [
+    "managing successful programmes"
+  ],
+  "type": "framework",
+  "category": "programme",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A framework for managing programmes: groups of projects that together deliver a change and its benefits.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "iso-21503"
+  ],
+  "source": {
+    "owner": "PeopleCert group (AXELOS)",
+    "title": "Managing Successful Programmes",
+    "url": "https://www.peoplecert.org/"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by the PeopleCert group (AXELOS); the text must not be copied.",
+    "trademarks": [
+      "MSP is a registered trademark of the PeopleCert group (AXELOS)."
+    ]
+  },
+  "access": "Buy the official manual (print or e-book) from the publisher or a reseller; training and certification are offered by accredited training organisations."
+}

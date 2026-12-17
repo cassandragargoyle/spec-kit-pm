@@ -1,0 +1,37 @@
+{
+  "id": "crisp-dm",
+  "name": "CRISP-DM",
+  "type": "methodology",
+  "category": "data-science",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "A process model for data mining and machine learning projects: six phases from business understanding to deployment, repeated as the team learns.",
+  "applicablePhases": [
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "stage-gate",
+    "lean-startup",
+    "tdsp"
+  ],
+  "artifacts": [
+    "spec.md",
+    "gantt.md"
+  ],
+  "source": {
+    "owner": "CRISP-DM consortium",
+    "title": "CRISP-DM 1.0: Step-by-step data mining guide"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The guide is distributed free of charge; the kit uses only the names of the phases and its own words."
+  },
+  "access": "Search for the title of the guide; free copies of the PDF are published by several universities and vendors."
+}

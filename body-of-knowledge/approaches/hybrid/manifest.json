@@ -1,0 +1,33 @@
+{
+  "id": "hybrid",
+  "name": "Hybrid",
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Combining plan-driven and adaptive approaches in one project, for example stage-based governance over agile delivery.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "waterfall",
+    "agile",
+    "prince2",
+    "scrum",
+    "stage-gate"
+  ],
+  "source": {
+    "owner": "General practice",
+    "title": "Hybrid project management"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "No single source; see the modules it combines."
+}

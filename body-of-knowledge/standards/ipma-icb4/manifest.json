@@ -1,0 +1,31 @@
+{
+  "id": "ipma-icb4",
+  "name": "IPMA ICB4 – Individual Competence Baseline",
+  "aliases": [
+    "icb4",
+    "icb"
+  ],
+  "type": "standard",
+  "category": "competence",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Describes the competences people need in project, programme and portfolio management; used to assess, develop and certify them.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "source": {
+    "owner": "IPMA (International Project Management Association)",
+    "title": "Individual Competence Baseline, version 4",
+    "url": "https://www.ipma.world/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "Copyrighted by IPMA; read it at the source and do not copy the text."
+  },
+  "access": "Download it from the IPMA website (registration can be required) or get it from the national IPMA association."
+}

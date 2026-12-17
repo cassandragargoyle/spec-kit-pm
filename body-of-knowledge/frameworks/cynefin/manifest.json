@@ -1,0 +1,32 @@
+{
+  "id": "cynefin",
+  "name": "Cynefin",
+  "type": "framework",
+  "category": "decision-making",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A sense-making framework that sorts situations into domains (clear, complicated, complex, chaotic and confusion) and suggests how to act in each.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "lean-startup",
+    "design-thinking"
+  ],
+  "source": {
+    "owner": "Dave Snowden (The Cynefin Company)",
+    "title": "The Cynefin framework",
+    "url": "https://thecynefin.co/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "Described at the source and in published articles; copyright stays with the authors."
+  },
+  "access": "Read the descriptions at the source."
+}

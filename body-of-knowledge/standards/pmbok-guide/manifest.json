@@ -1,0 +1,34 @@
+{
+  "id": "pmbok-guide",
+  "name": "PMBOK Guide",
+  "aliases": [
+    "pmbok"
+  ],
+  "type": "standard",
+  "category": "knowledge",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A guide to the body of knowledge of project management: performance domains, tailoring, models, methods and artefacts. A reference of knowledge, not a methodology to follow step by step.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "pmi-standard-for-project-management",
+    "iso-21502"
+  ],
+  "source": {
+    "owner": "PMI (Project Management Institute)",
+    "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
+    "url": "https://www.pmi.org/standards/pmbok"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by PMI; the text must not be copied. PMI members can download a digital copy as a member benefit; check the current terms at the source."
+  },
+  "access": "Buy the book from PMI or a bookseller, or download it as a PMI member."
+}

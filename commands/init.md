@@ -50,6 +50,11 @@ for confirmation instead.
    including an earlier project given as the original. Otherwise offer
    those of the catalogue whose *Use when* fits, with the reason. None is
    a valid answer.
+9. **Project profile** — when the request describes the kind of project
+   or names methods (for example "an AI project with Scrum and stage
+   gates"), propose the fitting profile of
+   [Project profiles](../project-profiles/README.md) with the reason, and
+   the principles it proposes. None is a valid answer.
 
 ## Procedure
 

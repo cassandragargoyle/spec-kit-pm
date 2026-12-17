@@ -1,0 +1,33 @@
+{
+  "id": "rapid-prototyping",
+  "name": "Rapid Prototyping",
+  "aliases": [
+    "prototyping"
+  ],
+  "type": "technique",
+  "category": "validation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Building quick, cheap versions of a solution to test an idea with users or data before investing in the full build.",
+  "applicablePhases": [
+    "discovery",
+    "execution"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "design-thinking",
+    "lean-startup",
+    "scrum"
+  ],
+  "source": {
+    "owner": "General practice",
+    "title": "Rapid prototyping"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

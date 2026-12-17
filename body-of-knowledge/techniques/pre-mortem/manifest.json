@@ -1,0 +1,39 @@
+{
+  "id": "pre-mortem",
+  "name": "Pre-mortem Analysis",
+  "aliases": [
+    "premortem",
+    "pre mortem"
+  ],
+  "type": "technique",
+  "category": "risk-management",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "The team imagines that the project has already failed and writes down why; the reasons become risks with owners and responses before the work starts.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "scrum",
+    "stage-gate",
+    "crisp-dm",
+    "lean-startup",
+    "swot",
+    "monte-carlo"
+  ],
+  "artifacts": [
+    "risks.md"
+  ],
+  "source": {
+    "owner": "Gary Klein",
+    "title": "Performing a Project Premortem (Harvard Business Review, 2007)"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "The technique is widely described; the article is copyrighted and sold by its publisher. The kit uses its own words."
+  },
+  "access": "Read the free descriptions; buy the article from Harvard Business Review."
+}

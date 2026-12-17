@@ -1,0 +1,32 @@
+{
+  "id": "extreme-programming",
+  "name": "Extreme Programming (XP)",
+  "aliases": [
+    "xp"
+  ],
+  "type": "methodology",
+  "category": "software-development",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "An agile method for software development built on engineering practices such as pair programming, test-driven development, continuous integration and small releases.",
+  "applicablePhases": [
+    "planning",
+    "execution"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "kanban"
+  ],
+  "source": {
+    "owner": "Kent Beck",
+    "title": "Extreme Programming Explained"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The defining book is copyrighted and sold by its publisher; the practice itself is widely described."
+  },
+  "access": "Buy the book; many free descriptions of the practices exist."
+}

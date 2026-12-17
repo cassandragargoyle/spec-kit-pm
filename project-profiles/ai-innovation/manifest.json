@@ -1,0 +1,29 @@
+{
+  "id": "ai-innovation",
+  "name": "AI Innovation Project",
+  "version": "1.0.0",
+  "summary": "A project that develops a new AI or data product with an uncertain value: stage-based governance with decision gates, experiments to validate the value, and an iterative data science lifecycle delivered in sprints.",
+  "principles": [
+    "ai-dominant"
+  ],
+  "standards": [
+    "iso-21502"
+  ],
+  "methodologies": [
+    "prince2",
+    "crisp-dm"
+  ],
+  "frameworks": [
+    "stage-gate",
+    "scrum"
+  ],
+  "approaches": [
+    "lean-startup"
+  ],
+  "techniques": [
+    "raci",
+    "pre-mortem",
+    "wbs",
+    "moscow"
+  ]
+}

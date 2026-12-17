@@ -1,0 +1,36 @@
+{
+  "id": "prince2",
+  "name": "PRINCE2",
+  "type": "methodology",
+  "category": "project-management",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A process-based method for managing projects: principles, themes and processes, with management by stages and by exception and a continued business justification.",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "iso-21502",
+    "prince2-agile",
+    "msp",
+    "stage-gate",
+    "scrum"
+  ],
+  "source": {
+    "owner": "PeopleCert group (AXELOS)",
+    "title": "Managing Successful Projects with PRINCE2",
+    "url": "https://www.peoplecert.org/"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by the PeopleCert group (AXELOS); the text must not be copied.",
+    "trademarks": [
+      "PRINCE2 is a registered trademark of the PeopleCert group (AXELOS)."
+    ]
+  },
+  "access": "Buy the official manual (print or e-book) from the publisher or a reseller; training and certification are offered by accredited training organisations."
+}

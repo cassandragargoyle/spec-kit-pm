@@ -1,0 +1,34 @@
+{
+  "id": "mop",
+  "name": "MoP (Management of Portfolios)",
+  "aliases": [
+    "management of portfolios"
+  ],
+  "type": "framework",
+  "category": "portfolio",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A framework for managing a portfolio of projects and programmes: selecting the right change and delivering it well.",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "msp",
+    "iso-21504"
+  ],
+  "source": {
+    "owner": "PeopleCert group (AXELOS)",
+    "title": "Management of Portfolios",
+    "url": "https://www.peoplecert.org/"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by the PeopleCert group (AXELOS); the text must not be copied.",
+    "trademarks": [
+      "MoP is a registered trademark of the PeopleCert group (AXELOS)."
+    ]
+  },
+  "access": "Buy the official manual (print or e-book) from the publisher or a reseller; training and certification are offered by accredited training organisations."
+}

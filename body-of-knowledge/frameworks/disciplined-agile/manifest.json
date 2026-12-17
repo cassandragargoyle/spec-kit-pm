@@ -1,0 +1,32 @@
+{
+  "id": "disciplined-agile",
+  "name": "Disciplined Agile",
+  "aliases": [
+    "da"
+  ],
+  "type": "framework",
+  "category": "way-of-working",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A toolkit that helps a team choose its own way of working from many options, depending on its context.",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "execution"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "kanban",
+    "lean"
+  ],
+  "source": {
+    "owner": "PMI (Project Management Institute)",
+    "title": "Disciplined Agile",
+    "url": "https://www.pmi.org/disciplined-agile"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "An overview is free at the source; the full toolkit, books and certification are sold by PMI."
+  },
+  "access": "Read the overview on the PMI website; buy the books or the toolkit from PMI."
+}

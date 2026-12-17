@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/project-profile-lifecycle.schema.json",
+  "title": "ProjectProfileLifecycle",
+  "description": "Phases of a project profile and the decision gates between them, project-profiles/<id>/lifecycle.json. Meaning and rules: project-profiles/README.md",
+  "type": "object",
+  "required": ["profile", "phases"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "profile": { "$ref": "#/$defs/id", "description": "Identifier of the profile this lifecycle belongs to" },
+    "phases": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/phase" }, "description": "In the order they run" },
+    "gates": { "type": "array", "items": { "$ref": "#/$defs/gate" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "phase": {
+      "type": "object",
+      "required": ["id", "name", "kitPhase", "purpose", "modules"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "kitPhase": { "enum": ["initiation", "discovery", "planning", "execution", "monitoring", "closing"], "description": "Phase of the kit vocabulary, matched against applicablePhases of the modules" },
+        "purpose": { "type": "string", "minLength": 1 },
+        "modules": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true, "description": "Modules of the profile used in this phase" }
+      }
+    },
+    "gate": {
+      "type": "object",
+      "required": ["id", "name", "after", "decidedBy", "criteria", "decisions"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1 },
+        "after": { "$ref": "#/$defs/id", "description": "Identifier of the phase the gate closes" },
+        "decidedBy": { "type": "string", "minLength": 1, "description": "Role named in the Charter, e.g. sponsor" },
+        "criteria": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "decisions": { "type": "array", "minItems": 1, "items": { "enum": ["go", "kill", "hold", "recycle"] }, "uniqueItems": true }
+      }
+    }
+  }
+}

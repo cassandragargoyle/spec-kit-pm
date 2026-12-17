@@ -1,0 +1,108 @@
+{
+  "profile": "ai-innovation",
+  "phases": [
+    {
+      "id": "initiation",
+      "name": "Initiation",
+      "kitPhase": "initiation",
+      "purpose": "Agree the Charter, the governance and the responsibilities, and state the value hypotheses of the idea.",
+      "modules": ["iso-21502", "prince2", "raci", "lean-startup"]
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery",
+      "kitPhase": "discovery",
+      "purpose": "Understand the business question and the data, and test the riskiest value hypotheses with cheap experiments.",
+      "modules": ["crisp-dm", "lean-startup", "moscow", "pre-mortem"]
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "kitPhase": "planning",
+      "purpose": "Break down the scope of the build, prioritise it for the fixed time and budget, and plan the sprints.",
+      "modules": ["wbs", "moscow", "scrum", "pre-mortem"]
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "kitPhase": "execution",
+      "purpose": "Prepare the data, build and evaluate the model in sprints, until the agreed measure of quality is reached.",
+      "modules": ["crisp-dm", "scrum"]
+    },
+    {
+      "id": "launch",
+      "name": "Launch",
+      "kitPhase": "execution",
+      "purpose": "Deploy the model into use, hand it over to its owner in operation, and start monitoring it.",
+      "modules": ["crisp-dm", "scrum"]
+    },
+    {
+      "id": "closing",
+      "name": "Closing",
+      "kitPhase": "closing",
+      "purpose": "Confirm the acceptance, evaluate the benefits against the Charter, and record the lessons.",
+      "modules": ["prince2", "stage-gate"]
+    }
+  ],
+  "gates": [
+    {
+      "id": "idea-screen",
+      "name": "Idea screen",
+      "after": "initiation",
+      "decidedBy": "sponsor",
+      "criteria": [
+        "The Charter is active and names the Project Manager",
+        "The value hypotheses are written and ordered by risk",
+        "The budget of the discovery phase is approved"
+      ],
+      "decisions": ["go", "kill", "hold"]
+    },
+    {
+      "id": "go-to-build",
+      "name": "Go to build",
+      "after": "discovery",
+      "decidedBy": "sponsor",
+      "criteria": [
+        "The riskiest value hypotheses held in experiments",
+        "The data is available, legal to use, and of sufficient quality on a sample",
+        "The measure of quality of the model is agreed with a named business person"
+      ],
+      "decisions": ["go", "kill", "hold", "recycle"]
+    },
+    {
+      "id": "plan-approval",
+      "name": "Plan approval",
+      "after": "planning",
+      "decidedBy": "sponsor",
+      "criteria": [
+        "The Must haves fit in the fixed time and budget",
+        "The top risks of the pre-mortem have owners and responses",
+        "The plan of the sprints is in gantt.md"
+      ],
+      "decisions": ["go", "kill", "recycle"]
+    },
+    {
+      "id": "go-to-launch",
+      "name": "Go to launch",
+      "after": "development",
+      "decidedBy": "sponsor",
+      "criteria": [
+        "The model meets the agreed measure of quality in the evaluation",
+        "The owner of the model in operation is named",
+        "Monitoring of the model is ready"
+      ],
+      "decisions": ["go", "kill", "hold", "recycle"]
+    },
+    {
+      "id": "post-launch-review",
+      "name": "Post-launch review",
+      "after": "launch",
+      "decidedBy": "sponsor",
+      "criteria": [
+        "The model runs in operation and is monitored",
+        "The first measured benefits are compared with the Charter"
+      ],
+      "decisions": ["go", "recycle"]
+    }
+  ]
+}

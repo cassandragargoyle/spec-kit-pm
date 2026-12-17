@@ -8,7 +8,8 @@ from pathlib import Path
 
 # What an adopting repository gets; pyproject.toml bundles the same items
 KIT_ITEMS = (
-    "agents", "commands", "contracts", "principles", "profiles", "scripts", "templates", "workflows",
+    "agents", "body-of-knowledge", "commands", "contracts", "principles", "profiles", "project-profiles",
+    "scripts", "templates", "workflows",
     "CLAUDE.md", "LICENSE", "README.cs.md", "README.md",
 )
 

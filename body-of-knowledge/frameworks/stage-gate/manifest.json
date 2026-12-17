@@ -1,0 +1,38 @@
+{
+  "id": "stage-gate",
+  "name": "Stage-Gate",
+  "aliases": [
+    "phase-gate",
+    "stage gate"
+  ],
+  "type": "framework",
+  "category": "governance",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "A framework for developing new products in stages separated by gates, where a decision body decides go, kill, hold or recycle on the basis of agreed criteria.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "scrum",
+    "crisp-dm",
+    "lean-startup"
+  ],
+  "source": {
+    "owner": "Robert G. Cooper",
+    "title": "Winning at New Products"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The books are copyrighted and sold by their publisher; the idea of phases and gates is widely described. The kit uses its own words.",
+    "trademarks": [
+      "Stage-Gate is a registered trademark of Stage-Gate International."
+    ]
+  },
+  "access": "Buy the books by Robert G. Cooper; many free descriptions of phase-gate processes exist."
+}

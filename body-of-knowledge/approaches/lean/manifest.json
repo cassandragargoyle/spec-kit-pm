@@ -1,0 +1,32 @@
+{
+  "id": "lean",
+  "name": "Lean",
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Delivering the most value for the customer with the least waste, by improving the flow of work continuously.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "kanban",
+    "six-sigma-dmaic",
+    "lean-startup",
+    "pdca"
+  ],
+  "source": {
+    "owner": "Toyota Production System; described by James P. Womack and Daniel T. Jones",
+    "title": "Lean Thinking"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; the books are sold by their publishers."
+}

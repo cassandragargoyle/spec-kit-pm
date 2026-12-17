@@ -28,6 +28,17 @@ A plan, board, or report that existed before the Charter is not an artifact you 
 
 Read every principle named in the Charter's `principles` before planning, follow its steps (with more principles, their *Combination* section), and run its *Checks* — see [Project principles](../principles/README.md). Propose a fitting principle when the Charter names none; never add one yourself.
 
+## Project Profile
+
+When the Charter names a `project_profile`, read `project-profiles/<id>/manifest.json` and its `lifecycle.json` — see [Project profiles](../project-profiles/README.md).
+
+1. Put the gates of the lifecycle as milestones into `gantt.md`; a gate decision goes to `decisions.md`.
+2. For an activity, use the modules the lifecycle lists for the current phase, found as described in [Finding a module](../body-of-knowledge/README.md#finding-a-module).
+3. For a `documented` module, follow its `instructions.md`. For a `catalogued` one, give its `summary` and `access`; never reproduce the text of a licensed source.
+4. Leaving out a module or a gate of the profile needs an entry in `decisions.md`.
+
+Without a profile, propose one of the catalogue when it fits; never set one yourself. Modules of the [body of knowledge](../body-of-knowledge/README.md) can be used without a profile.
+
 ## Preflight (Initiation Gate)
 
 Before producing any planning artifact (Gantt chart, risk register, KPI sheet, status report, decision log entry), verify all of the following:
@@ -70,7 +81,7 @@ When the [preflight](#preflight-initiation-gate) finds `authoring_party` missing
    Auto-fill `authoring_party` with the mapped value and add the marker `# inferred from CLAUDE.local.md (organisation match → <role label>)`.
 6. **Fallback: ask.** If `CLAUDE.local.md` is absent, the required Identity fields are missing, no Party matches, or multiple Parties match, fall back to the preflight's standard refusal: produce a Charter draft with `authoring_party: <<TO FILL>>` and ask the user which Party (`customer` / `supplier` / `internal` / `joint`) is authoring the Charter. The agent MAY also auto-fill `authoring_party: internal` (with a visible marker) when `source_authority` unambiguously names a single organisation with no counterparty (e.g. an internal OKR, board minutes of the authoring org).
 
-**Per-org profile selection.** When a per-org profile is consulted in step 4 or step 5, the agent MUST select **at most one** profile from `profiles/` — the one whose `organisation` (or any of its `legal_names`) matches the developer's `Organisation`. Profiles MUST NEVER be merged.
+**Per-org profile selection.** An organisation profile in `profiles/` is not a [project profile](../project-profiles/README.md). When a per-org profile is consulted in step 4 or step 5, the agent MUST select **at most one** profile from `profiles/` — the one whose `organisation` (or any of its `legal_names`) matches the developer's `Organisation`. Profiles MUST NEVER be merged.
 
 ### Auxiliary inferences
 

@@ -1,0 +1,32 @@
+{
+  "id": "iso-21500",
+  "name": "ISO 21500",
+  "type": "standard",
+  "category": "concepts",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Sets out the shared terms and concepts of project, programme and portfolio management; the entry point to the ISO 2150x family.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "pmbok-guide",
+    "pmi-standard-for-project-management"
+  ],
+  "source": {
+    "owner": "ISO (International Organization for Standardization)",
+    "title": "ISO 21500 Project, programme and portfolio management — Context and concepts",
+    "url": "https://www.iso.org/search.html?q=ISO%2021500"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by ISO; the text must not be copied or shared. Every reader needs a licensed copy."
+  },
+  "access": "Buy it from the ISO store or from the national standards body of your country."
+}

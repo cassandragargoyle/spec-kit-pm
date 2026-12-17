@@ -1,0 +1,25 @@
+{
+  "id": "swot",
+  "name": "SWOT Analysis",
+  "type": "technique",
+  "category": "strategy",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Listing internal Strengths and Weaknesses and external Opportunities and Threats, to support a strategic decision.",
+  "applicablePhases": [
+    "initiation",
+    "discovery"
+  ],
+  "compatibleWith": [
+    "pre-mortem"
+  ],
+  "source": {
+    "owner": "General practice",
+    "title": "SWOT analysis"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

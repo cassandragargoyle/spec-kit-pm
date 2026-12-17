@@ -1,0 +1,28 @@
+{
+  "id": "feature-driven-development",
+  "name": "Feature-Driven Development",
+  "aliases": [
+    "fdd"
+  ],
+  "type": "methodology",
+  "category": "software-development",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "An iterative development method that plans, designs and builds a system feature by feature on top of an overall domain model.",
+  "applicablePhases": [
+    "planning",
+    "execution"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "source": {
+    "owner": "Jeff De Luca and Peter Coad",
+    "title": "Java Modeling in Color with UML (chapter 6)"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the published descriptions of the method; the book is sold by its publisher."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "effectuation",
+  "name": "Effectuation",
+  "type": "approach",
+  "category": "innovation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Starting from the means at hand (who we are, what we know, whom we know) and moving to the goals they make reachable, with affordable loss as the limit.",
+  "applicablePhases": [
+    "initiation",
+    "discovery"
+  ],
+  "approachGroups": [
+    "innovative"
+  ],
+  "compatibleWith": [
+    "lean-startup",
+    "design-thinking"
+  ],
+  "source": {
+    "owner": "Saras D. Sarasvathy",
+    "title": "Effectuation: Elements of Entrepreneurial Expertise"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions and articles; the book is sold by its publisher."
+}

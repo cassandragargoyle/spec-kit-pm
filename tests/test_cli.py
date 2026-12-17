@@ -46,6 +46,16 @@ def test_init_creates_kit_and_adapter(cwd: Path, agent: str) -> None:
     assert not (cwd / "demo/specs").exists()
 
 
+def test_init_installs_body_of_knowledge_and_project_profiles(cwd: Path) -> None:
+    run("init", "demo", "--agent", "claude")
+    kit = cwd / "demo/.pm-spec"
+    assert (kit / "body-of-knowledge/techniques/pre-mortem/instructions.md").is_file()
+    assert (kit / "body-of-knowledge/techniques/pre-mortem/templates/pre-mortem-record.md").is_file()
+    assert len(list((kit / "body-of-knowledge").glob("*/*/manifest.json"))) == len(list((ROOT / "body-of-knowledge").glob("*/*/manifest.json")))
+    assert (kit / "project-profiles/ai-innovation/lifecycle.json").is_file()
+    assert (kit / "profiles/example-company/identity.yml").is_file()
+
+
 def test_init_here_keeps_existing_files_unless_forced(cwd: Path) -> None:
     adapter = cwd / ".claude/skills/specpm-init/SKILL.md"
     adapter.parent.mkdir(parents=True)

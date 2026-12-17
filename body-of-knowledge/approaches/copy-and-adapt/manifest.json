@@ -1,0 +1,28 @@
+{
+  "id": "copy-and-adapt",
+  "name": "Copy & Adapt",
+  "aliases": [
+    "copy and adapt"
+  ],
+  "type": "approach",
+  "category": "reuse",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Start from a solution that already works, change only what must differ and pass the result on. The kit describes it as a project principle; this module only links to it.",
+  "applicablePhases": [
+    "initiation",
+    "planning"
+  ],
+  "kitReferences": [
+    "principles/copy-and-adapt.md"
+  ],
+  "source": {
+    "owner": "spec-kit-pm",
+    "title": "Copy & Adapt principle"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "Described by the kit itself under its MIT licence."
+  },
+  "access": "Part of the kit: principles/copy-and-adapt.md."
+}

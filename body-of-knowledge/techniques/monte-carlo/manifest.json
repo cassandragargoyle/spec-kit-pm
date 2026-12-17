@@ -1,0 +1,34 @@
+{
+  "id": "monte-carlo",
+  "name": "Monte Carlo Simulation",
+  "aliases": [
+    "monte carlo"
+  ],
+  "type": "technique",
+  "category": "risk-management",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Running a schedule or cost model many times with random values from estimated ranges, to get the probability of meeting a date or budget.",
+  "applicablePhases": [
+    "planning",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "pert",
+    "cpm",
+    "pre-mortem"
+  ],
+  "artifacts": [
+    "risks.md",
+    "gantt.md"
+  ],
+  "source": {
+    "owner": "General practice",
+    "title": "Monte Carlo method"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "waterfall",
+  "name": "Waterfall",
+  "aliases": [
+    "sequential",
+    "plan-driven"
+  ],
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Sequential delivery: requirements, design, build, test and deployment one after another, each finished before the next starts.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "hybrid",
+    "wbs",
+    "cpm"
+  ],
+  "source": {
+    "owner": "Described by Winston W. Royce (1970), who also warned about its risks",
+    "title": "Managing the Development of Large Software Systems"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; the original paper is widely available."
+}

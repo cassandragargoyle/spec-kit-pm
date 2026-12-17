@@ -1,0 +1,27 @@
+{
+  "id": "iso-21504",
+  "name": "ISO 21504",
+  "type": "standard",
+  "category": "portfolio",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Guidance on managing a portfolio: selecting, prioritising and balancing projects and programmes against the strategy of an organisation.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "source": {
+    "owner": "ISO (International Organization for Standardization)",
+    "title": "ISO 21504 Project, programme and portfolio management — Guidance on portfolio management",
+    "url": "https://www.iso.org/search.html?q=ISO%2021504"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by ISO; the text must not be copied or shared. Every reader needs a licensed copy."
+  },
+  "access": "Buy it from the ISO store or from the national standards body of your country."
+}

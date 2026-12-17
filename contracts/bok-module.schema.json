@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/bok-module.schema.json",
+  "title": "BodyOfKnowledgeModule",
+  "description": "Manifest of one module of the body of knowledge, body-of-knowledge/<type directory>/<id>/manifest.json. Meaning and rules: body-of-knowledge/README.md",
+  "type": "object",
+  "required": ["id", "name", "type", "version", "status", "summary", "source", "license", "access"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "#/$defs/id", "description": "Unique in the whole catalogue; the name of the module directory" },
+    "name": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true, "description": "Other names an agent matches, e.g. abbreviations" },
+    "type": { "enum": ["standard", "methodology", "framework", "approach", "technique", "tool"] },
+    "category": { "$ref": "#/$defs/id", "description": "Group inside the type, e.g. risk-management" },
+    "version": { "type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$", "description": "Semantic version of the module, independent of the kit" },
+    "status": { "enum": ["catalogued", "documented"], "description": "catalogued: manifest only; documented: with instructions.md" },
+    "summary": { "type": "string", "minLength": 1, "description": "Own words of the kit, never text copied from the source" },
+    "applicablePhases": { "type": "array", "items": { "$ref": "#/$defs/phase" }, "uniqueItems": true },
+    "approachGroups": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true, "description": "Groups of the overview by management approach, e.g. agile, innovative" },
+    "compatibleWith": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true, "description": "Identifiers of modules this one is known to combine with" },
+    "artifacts": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+\\.md$" }, "uniqueItems": true, "description": "Per-project artifacts the output of the module goes to, e.g. risks.md" },
+    "kitReferences": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true, "description": "Paths of kit files the module relies on instead of repeating them, relative to the kit root" },
+    "source": {
+      "type": "object",
+      "required": ["owner", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "owner": { "type": "string", "minLength": 1, "description": "Author or organisation that owns or originated the source" },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": ["kind", "terms"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": ["general-practice", "open", "free-access", "paid"],
+          "description": "general-practice: no single text owns the practice; open: open licence; free-access: free to read, all rights reserved; paid: purchase or membership"
+        },
+        "terms": { "type": "string", "minLength": 1 },
+        "trademarks": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "access": { "type": "string", "minLength": 1, "description": "How to obtain the source legally" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "phase": { "enum": ["initiation", "discovery", "planning", "execution", "monitoring", "closing"] }
+  }
+}

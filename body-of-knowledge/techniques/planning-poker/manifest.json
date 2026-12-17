@@ -1,0 +1,32 @@
+{
+  "id": "planning-poker",
+  "name": "Planning Poker",
+  "aliases": [
+    "scrum poker"
+  ],
+  "type": "technique",
+  "category": "estimation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Estimating effort as a team: every member shows an estimate card at the same time, the outliers explain, and the team estimates again until it agrees.",
+  "applicablePhases": [
+    "planning",
+    "execution"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "delphi"
+  ],
+  "source": {
+    "owner": "James Grenning; popularised by Mike Cohn",
+    "title": "Planning Poker"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "The technique is widely described.",
+    "trademarks": [
+      "Planning Poker is a registered trademark of Mountain Goat Software."
+    ]
+  },
+  "access": "Read the free descriptions; no single source."
+}

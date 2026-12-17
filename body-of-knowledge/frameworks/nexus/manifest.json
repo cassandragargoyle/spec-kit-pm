@@ -1,0 +1,27 @@
+{
+  "id": "nexus",
+  "name": "Nexus",
+  "type": "framework",
+  "category": "scaling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A framework for coordinating three to nine Scrum teams that work on one product, with an integration team.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "scrum"
+  ],
+  "source": {
+    "owner": "Scrum.org",
+    "title": "The Nexus Guide",
+    "url": "https://www.scrum.org/resources/online-nexus-guide"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The guide can be read at the source; check its licence there before reusing any text."
+  },
+  "access": "Read the Nexus Guide on the Scrum.org website."
+}

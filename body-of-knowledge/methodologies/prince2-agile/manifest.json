@@ -1,0 +1,35 @@
+{
+  "id": "prince2-agile",
+  "name": "PRINCE2 Agile",
+  "type": "methodology",
+  "category": "project-management",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Guidance on combining PRINCE2 governance with agile delivery such as Scrum or Kanban.",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "scrum",
+    "kanban",
+    "moscow"
+  ],
+  "source": {
+    "owner": "PeopleCert group (AXELOS)",
+    "title": "PRINCE2 Agile",
+    "url": "https://www.peoplecert.org/"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by the PeopleCert group (AXELOS); the text must not be copied.",
+    "trademarks": [
+      "PRINCE2 Agile is a registered trademark of the PeopleCert group (AXELOS)."
+    ]
+  },
+  "access": "Buy the official manual (print or e-book) from the publisher or a reseller; training and certification are offered by accredited training organisations."
+}

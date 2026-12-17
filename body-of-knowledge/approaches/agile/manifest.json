@@ -1,0 +1,33 @@
+{
+  "id": "agile",
+  "name": "Agile",
+  "aliases": [
+    "adaptive"
+  ],
+  "type": "approach",
+  "category": "delivery",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Adaptive delivery in short cycles with frequent feedback, following the values and principles of the Manifesto for Agile Software Development.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "kanban",
+    "extreme-programming",
+    "hybrid"
+  ],
+  "source": {
+    "owner": "Authors of the Manifesto for Agile Software Development (2001)",
+    "title": "Manifesto for Agile Software Development",
+    "url": "https://agilemanifesto.org/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The Manifesto may be copied freely only in its entirety with its notice; the kit links to it instead."
+  },
+  "access": "Read the Manifesto and its principles at the source."
+}

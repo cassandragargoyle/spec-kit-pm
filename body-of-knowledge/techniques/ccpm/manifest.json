@@ -1,0 +1,32 @@
+{
+  "id": "ccpm",
+  "name": "CCPM (Critical Chain Project Management)",
+  "aliases": [
+    "critical chain"
+  ],
+  "type": "technique",
+  "category": "scheduling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Scheduling by the chain of activities and shared resources, with buffers that protect the end date instead of safety time in every task.",
+  "applicablePhases": [
+    "planning",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "cpm",
+    "wbs"
+  ],
+  "artifacts": [
+    "gantt.md"
+  ],
+  "source": {
+    "owner": "Eliyahu M. Goldratt",
+    "title": "Critical Chain"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "The defining book is copyrighted and sold by its publisher; the practice itself is widely described."
+  },
+  "access": "Buy the book; many free descriptions exist."
+}

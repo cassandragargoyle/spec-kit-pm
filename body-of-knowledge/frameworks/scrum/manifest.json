@@ -1,0 +1,40 @@
+{
+  "id": "scrum",
+  "name": "Scrum",
+  "type": "framework",
+  "category": "delivery",
+  "version": "1.0.0",
+  "status": "documented",
+  "summary": "A lightweight framework for delivering complex products in short fixed cycles (sprints) with three accountabilities, five events and three artifacts.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "approachGroups": [
+    "agile"
+  ],
+  "compatibleWith": [
+    "kanban",
+    "extreme-programming",
+    "prince2-agile",
+    "stage-gate",
+    "crisp-dm",
+    "nexus",
+    "less",
+    "scrum-at-scale",
+    "safe",
+    "moscow",
+    "planning-poker"
+  ],
+  "source": {
+    "owner": "Ken Schwaber and Jeff Sutherland",
+    "title": "The Scrum Guide",
+    "url": "https://scrumguides.org/"
+  },
+  "license": {
+    "kind": "open",
+    "terms": "The Scrum Guide is offered under the Creative Commons Attribution-ShareAlike 4.0 licence; derived text must credit the authors and keep the licence. The kit uses its own words."
+  },
+  "access": "Read or download the Scrum Guide free of charge at the source."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "delphi",
+  "name": "Delphi Method",
+  "aliases": [
+    "delphi technique"
+  ],
+  "type": "technique",
+  "category": "estimation",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Reaching an expert estimate in anonymous rounds: experts answer, see a summary of the answers and revise until the answers converge.",
+  "applicablePhases": [
+    "initiation",
+    "planning"
+  ],
+  "compatibleWith": [
+    "pert",
+    "planning-poker"
+  ],
+  "source": {
+    "owner": "RAND Corporation (1950s)",
+    "title": "Delphi method"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; no single source."
+}

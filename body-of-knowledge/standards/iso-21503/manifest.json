@@ -1,0 +1,27 @@
+{
+  "id": "iso-21503",
+  "name": "ISO 21503",
+  "type": "standard",
+  "category": "programme",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Guidance on managing a programme: a group of related projects and activities that together deliver benefits.",
+  "applicablePhases": [
+    "initiation",
+    "discovery",
+    "planning",
+    "execution",
+    "monitoring",
+    "closing"
+  ],
+  "source": {
+    "owner": "ISO (International Organization for Standardization)",
+    "title": "ISO 21503 Project, programme and portfolio management — Guidance on programme management",
+    "url": "https://www.iso.org/search.html?q=ISO%2021503"
+  },
+  "license": {
+    "kind": "paid",
+    "terms": "Copyrighted by ISO; the text must not be copied or shared. Every reader needs a licensed copy."
+  },
+  "access": "Buy it from the ISO store or from the national standards body of your country."
+}

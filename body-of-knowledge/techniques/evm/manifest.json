@@ -1,0 +1,31 @@
+{
+  "id": "evm",
+  "name": "EVM (Earned Value Management)",
+  "aliases": [
+    "earned value"
+  ],
+  "type": "technique",
+  "category": "performance-measurement",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "Measuring performance by comparing planned value, earned value and actual cost, which gives schedule and cost variances and forecasts.",
+  "applicablePhases": [
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "wbs",
+    "prince2"
+  ],
+  "artifacts": [
+    "kpis.md"
+  ],
+  "source": {
+    "owner": "General practice",
+    "title": "Earned Value Management"
+  },
+  "license": {
+    "kind": "general-practice",
+    "terms": "A widely described practice; no single text owns it. The kit describes it in its own words."
+  },
+  "access": "Read the free descriptions; formal standards on EVM are sold by their publishers."
+}

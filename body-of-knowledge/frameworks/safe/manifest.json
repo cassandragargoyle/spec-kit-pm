@@ -1,0 +1,32 @@
+{
+  "id": "safe",
+  "name": "SAFe (Scaled Agile Framework)",
+  "type": "framework",
+  "category": "scaling",
+  "version": "0.1.0",
+  "status": "catalogued",
+  "summary": "A framework for running agile delivery across many teams of a large organisation, from team to portfolio level.",
+  "applicablePhases": [
+    "planning",
+    "execution",
+    "monitoring"
+  ],
+  "compatibleWith": [
+    "scrum",
+    "kanban",
+    "okr"
+  ],
+  "source": {
+    "owner": "Scaled Agile, Inc.",
+    "title": "Scaled Agile Framework",
+    "url": "https://scaledagileframework.com/"
+  },
+  "license": {
+    "kind": "free-access",
+    "terms": "The framework can be read at the source; text and diagrams are copyrighted by Scaled Agile, Inc.",
+    "trademarks": [
+      "SAFe and Scaled Agile Framework are registered trademarks of Scaled Agile, Inc."
+    ]
+  },
+  "access": "Read the framework on its website; training and certification are sold by Scaled Agile, Inc. and its partners."
+}

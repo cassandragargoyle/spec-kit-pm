@@ -22,10 +22,12 @@ spec-kit-pm/
     sources/        source register (evidence for statements and decisions)
     methodology/    instruction registry (identifiers of methodology rules)
   principles/       ways of working a project may commit to (see principles/README.md)
+  body-of-knowledge/  catalogue of PM methods, one module per item (see body-of-knowledge/README.md)
+  project-profiles/   compositions of modules for a kind of project (see project-profiles/README.md)
   contracts/        JSON Schemas of the data files (see Contracts)
   agents/           AI agent instructions (pm, reviewer, risk-analyst, reporter)
   workflows/        project-initiation, gradual-adoption, spec-to-plan, execution-loop
-  profiles/         company / industry customization (example-company/)
+  profiles/         organisation profiles: company / industry customization (example-company/)
   examples/         worked examples
   scripts/          reference tools for the templates (see Scripts)
     python/
@@ -64,6 +66,15 @@ All **persisted** content — Markdown, file names, commit messages, agent promp
 ### Principles
 
 One file per project principle in `principles/`, in the format given by [principles/README.md](principles/README.md) and checked by `tests/test_principles.py`. A Czech translation `<id>.cs.md` is allowed for readers; the English file takes precedence, and the tests fail when the translation falls behind. A new principle starts as `draft` and needs a row in the catalogue.
+
+### Body of Knowledge and Project Profiles
+
+One module per item in `body-of-knowledge/<type directory>/<id>/`, and one profile per directory in `project-profiles/<id>/`, in the format given by [body-of-knowledge/README.md](body-of-knowledge/README.md) and [project-profiles/README.md](project-profiles/README.md) and checked by `tests/test_body_of_knowledge.py`.
+
+- The kit is a tool, not a collection of downloaded texts: never copy text, tables, or diagrams of a licensed source. A module describes its item in the kit's own words and names the source, the licence, and how to obtain it.
+- A profile composes modules by `id` and never copies their content.
+- A project profile (`project-profiles/`) and an organisation profile (`profiles/`) are different things; do not mix them.
+- A new module needs its row in the catalogue of `body-of-knowledge/README.md`.
 
 ### Contracts
 
