@@ -1,0 +1,18 @@
+{
+  "id": "pre-mortem",
+  "name": "Pre-mortem Analysis",
+  "type": "technique",
+  "category": "risk-management",
+  "version": "1.0.0",
+  "description": "Identification of potential project failures",
+  "applicablePhases": [
+    "initiation",
+    "planning",
+    "discovery"
+  ],
+  "compatibleWith": [
+    "prince2",
+    "scrum",
+    "stage-gate"
+  ]
+}

@@ -1,0 +1,1 @@
+Soubor manifest.json umožňuje AI agentům jednotlivé moduly automaticky vyhledávat a používat.

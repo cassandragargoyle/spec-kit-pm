@@ -1,0 +1,24 @@
+{
+  "id": "ai-innovation",
+  "name": "AI Innovation Project",
+  "standards": [
+    "iso-21502"
+  ],
+  "methodologies": [
+    "prince2",
+    "crisp-dm"
+  ],
+  "frameworks": [
+    "stage-gate",
+    "scrum"
+  ],
+  "approaches": [
+    "lean-startup"
+  ],
+  "techniques": [
+    "raci",
+    "pre-mortem",
+    "wbs",
+    "moscow"
+  ]
+}
