@@ -19,8 +19,12 @@ the PMBOK Guide, SAFe, books) are copyrighted or sold.
 2. The manifest names the owner of the source, the kind of its licence, and how to obtain it
    legally (`source`, `license`, `access`).
 3. No module contains text, tables or diagrams copied from a licensed source.
-4. A licensed module stays `catalogued`: the team that uses it needs its own copy of the source.
-   The kit writes instructions only for practices it can describe in its own words.
+4. A module whose use needs the licensed text itself stays `catalogued`: standards and official
+   manuals such as ISO 21502, PRINCE2 or the PMBOK Guide. The team that uses it needs its own copy.
+5. A practice that is widely described in other sources can be `documented` in the kit's own
+   words, even when its defining book or article is sold (for example Stage-Gate or Lean Startup).
+   Its instructions name the source in the section *Source*, and `license` still says how to
+   obtain it.
 
 The licence data is a summary for orientation. Check the current terms at the source before
 you rely on them.

@@ -27,6 +27,13 @@
     "moscow",
     "planning-poker"
   ],
+  "artifacts": [
+    "spec.md",
+    "gantt.md",
+    "risks.md",
+    "decisions.md",
+    "tasks.md"
+  ],
   "source": {
     "owner": "Ken Schwaber and Jeff Sutherland",
     "title": "The Scrum Guide",

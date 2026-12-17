@@ -33,8 +33,10 @@ stop is stopped early, when stopping is still cheap.
    Record the gates as milestones in `gantt.md`.
 2. **Plan only the next stage in detail.** The later stages stay rough until their gate.
 3. **Work the stage.** The team produces the evidence the next gate needs, not more.
-4. **Prepare the gate.** Before the gate, collect the evidence in a short gate brief: results,
-   updated business case, top risks from `risks.md`, the plan and budget of the next stage.
+4. **Prepare the gate.** Before the gate, collect the evidence in a short gate brief from the
+   [template](templates/gate-brief.md), stored as `gate-<gate id>.md` in the project's
+   `artifact_directory`: results, updated business case, top risks from `risks.md`, the plan and
+   budget of the next stage.
    Run a [Pre-mortem](../../techniques/pre-mortem/instructions.md) on the next stage when
    it is costly.
 5. **Decide.** The named decision maker decides one of:
@@ -48,7 +50,7 @@ stop is stopped early, when stopping is still cheap.
 ## Outputs
 
 - Gates as milestones in `gantt.md`
-- A gate brief for each gate
+- A gate brief `gate-<gate id>.md` for each gate
 - A decision for each gate in `decisions.md`
 
 ## Checks
@@ -61,6 +63,6 @@ stop is stopped early, when stopping is still cheap.
 ## Source
 
 The idea of stages and gates for product development is widely described. The name
-"Stage-Gate" comes from Robert G. Cooper and is a registered trademark of Stage-Gate
-International; this text is the kit's own description of a phase-gate process. See
+"Stage-Gate" comes from Robert G. Cooper; Stage-Gate® is a registered trademark of Stage-Gate
+Inc.; this text is the kit's own description of a phase-gate process. See
 [manifest.json](manifest.json) for the source and how to obtain it.

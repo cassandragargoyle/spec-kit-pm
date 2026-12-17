@@ -47,7 +47,7 @@ riskiest one, measures what real users do, and decides to persevere or pivot.
 
 - Hypotheses with their order in `spec.md`
 - One record per experiment in `decisions.md`
-- An updated specification after each pivot
+- An updated `spec.md` and `risks.md` after each experiment
 
 ## Checks
 

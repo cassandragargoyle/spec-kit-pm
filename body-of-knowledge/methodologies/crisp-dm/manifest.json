@@ -23,7 +23,9 @@
   ],
   "artifacts": [
     "spec.md",
-    "gantt.md"
+    "gantt.md",
+    "risks.md",
+    "decisions.md"
   ],
   "source": {
     "owner": "CRISP-DM consortium",

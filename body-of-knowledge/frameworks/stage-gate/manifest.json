@@ -23,6 +23,10 @@
     "crisp-dm",
     "lean-startup"
   ],
+  "artifacts": [
+    "gantt.md",
+    "decisions.md"
+  ],
   "source": {
     "owner": "Robert G. Cooper",
     "title": "Winning at New Products"
@@ -31,7 +35,7 @@
     "kind": "paid",
     "terms": "The books are copyrighted and sold by their publisher; the idea of phases and gates is widely described. The kit uses its own words.",
     "trademarks": [
-      "Stage-Gate is a registered trademark of Stage-Gate International."
+      "Stage-Gate® is a registered trademark of Stage-Gate Inc."
     ]
   },
   "access": "Buy the books by Robert G. Cooper; many free descriptions of phase-gate processes exist."

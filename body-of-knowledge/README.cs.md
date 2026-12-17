@@ -25,8 +25,11 @@ knihy) je chráněno autorským právem nebo se prodává.
 2. Manifest jmenuje vlastníka zdroje, druh licence a způsob, jak zdroj legálně získat
    (`source`, `license`, `access`).
 3. Žádný modul neobsahuje text, tabulky ani diagramy převzaté z licencovaného zdroje.
-4. Licencovaný modul zůstává `catalogued`: tým, který ho používá, potřebuje vlastní kopii zdroje.
-   Kit píše instrukce jen k postupům, které umí popsat vlastními slovy.
+4. Modul, jehož použití potřebuje samotný licencovaný text, zůstává `catalogued`: normy a oficiální
+   příručky jako ISO 21502, PRINCE2 nebo PMBOK Guide. Tým, který ho používá, potřebuje vlastní kopii.
+5. Postup, který je široce popsán i v jiných zdrojích, může být `documented` vlastními slovy kitu,
+   i když se jeho definující kniha nebo článek prodává (např. Stage-Gate nebo Lean Startup). Jeho
+   instrukce jmenují zdroj v sekci *Source* a `license` dál říká, jak zdroj získat.
 
 Údaje o licencích jsou shrnutím pro orientaci. Než se na ně spolehnete, ověřte aktuální
 podmínky u zdroje.

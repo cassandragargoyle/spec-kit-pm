@@ -31,8 +31,10 @@ or the assumptions.
 
 ## Steps
 
-1. **Set the scene.** The facilitator states the goal and the date of the end of the project,
-   then says: "It is that date. The project failed clearly. We are here to understand why."
+1. **Set the scene.** Choose what is reviewed: the whole project, or the next stage when the
+   pre-mortem prepares a decision gate. The facilitator states the goal and the end date of that
+   project or stage, then says: "It is that date. It failed clearly. We are here to understand
+   why."
 2. **Write alone.** For 5 to 10 minutes every participant writes, without talking, all the
    reasons for the failure they can think of. Each reason is one short sentence.
 3. **Collect in rounds.** Each participant reads one reason per round, until all reasons are

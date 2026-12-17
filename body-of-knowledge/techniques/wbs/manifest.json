@@ -20,6 +20,7 @@
     "raci"
   ],
   "artifacts": [
+    "spec.md",
     "gantt.md"
   ],
   "source": {

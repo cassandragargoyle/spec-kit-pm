@@ -25,7 +25,8 @@
     "monte-carlo"
   ],
   "artifacts": [
-    "risks.md"
+    "risks.md",
+    "decisions.md"
   ],
   "source": {
     "owner": "Gary Klein",

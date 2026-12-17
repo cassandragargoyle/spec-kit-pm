@@ -13,7 +13,9 @@ Participants: <names>
 
 ## Scenario
 
-On <end date of the project> the project failed because <goal not reached>.
+Reviewed: <the whole project / the stage after gate <gate id>>
+
+On <end date of the project or stage> it failed because <goal not reached>.
 
 ## Reasons
 

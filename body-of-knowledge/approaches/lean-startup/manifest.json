@@ -21,6 +21,11 @@
     "discovery-driven-planning",
     "crisp-dm"
   ],
+  "artifacts": [
+    "spec.md",
+    "risks.md",
+    "decisions.md"
+  ],
   "source": {
     "owner": "Eric Ries",
     "title": "The Lean Startup"

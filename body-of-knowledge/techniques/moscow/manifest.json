@@ -21,7 +21,8 @@
     "wbs"
   ],
   "artifacts": [
-    "spec.md"
+    "spec.md",
+    "decisions.md"
   ],
   "source": {
     "owner": "Dai Clegg; part of DSDM",

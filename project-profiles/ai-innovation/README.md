@@ -47,6 +47,28 @@ flowchart LR
 Each gate is decided by the sponsor: go, kill, hold or recycle, as listed for the gate in
 [lifecycle.json](lifecycle.json). The decision goes to `decisions.md`.
 
+*Go to build* decides whether the build is funded at all: a go opens the planning of the build,
+and *Plan approval* then releases development on the approved plan. One
+[Pre-mortem](../../body-of-knowledge/techniques/pre-mortem/instructions.md) on the stages after
+*Go to build* serves both gates; repeat it before *Plan approval* only when the plan changed a
+lot.
+
+## Relation to the Principle AI-Dominant
+
+The steps of [AI-Dominant Project](../../principles/ai-dominant.md) run inside the phases of the
+profile. The principle owns its checks; the profile adds only where they are decided.
+
+| Step of the principle | Phase of the profile | Gate of the principle decided at |
+| --------------------- | -------------------- | -------------------------------- |
+| Frame | Initiation | Idea screen |
+| Data, Prove | Discovery | Go to build |
+| Build | Planning, Development | Go to launch |
+| Introduce | Launch | Post-launch review |
+| Operate | after Closing | Acceptance of the owner in Closing |
+
+The decisions of the principle map to the gate decisions: **go** is go, **reframe** is recycle,
+**stop** is kill.
+
 ## Using the Profile
 
 1. Name the profile in the Charter: `project_profile: ai-innovation`.

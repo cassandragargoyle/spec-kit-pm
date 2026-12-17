@@ -18,6 +18,7 @@ TYPE_DIRS = {
     "approach": "approaches", "technique": "techniques", "tool": "tools",
 }
 PROFILE_KEYS = {directory: type_ for type_, directory in TYPE_DIRS.items()}
+PROJECT_ARTIFACTS = ("project.md", "spec.md", "gantt.md", "risks.md", "kpis.md", "decisions.md", "tasks.md")
 SECTIONS = ("Purpose", "Use when", "Do not use when", "Inputs", "Steps", "Outputs", "Checks", "Source")
 
 MANIFESTS = sorted(BOK.glob("*/*/manifest.json"))
@@ -111,6 +112,15 @@ def test_documented_module_has_instructions(path: Path) -> None:
         lines = instructions.read_text(encoding="utf-8").splitlines()
         assert lines[0] == f"# {module['name']}"
         assert [line[3:] for line in lines if line.startswith("## ")] == list(SECTIONS)
+
+
+@pytest.mark.parametrize("path", MANIFESTS, ids=lambda p: p.parent.name)
+def test_artifacts_match_outputs_of_instructions(path: Path) -> None:
+    module, instructions = load(path), path.parent / "instructions.md"
+    if not instructions.is_file():
+        return
+    outputs = instructions.read_text(encoding="utf-8").split("## Outputs", 1)[1].split("\n## ", 1)[0]
+    assert sorted(module.get("artifacts", [])) == sorted(a for a in PROJECT_ARTIFACTS if f"`{a}`" in outputs)
 
 
 def test_no_empty_module_directory() -> None:

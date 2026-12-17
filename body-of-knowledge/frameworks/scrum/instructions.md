@@ -49,6 +49,7 @@ Guide; this module says how a project managed with the kit uses them.
 - Sprints and milestones in `gantt.md`
 - An increment that meets the Definition of Done at the end of every sprint
 - Updated `spec.md`, `risks.md` and status reports after every Sprint Review
+- Changes of scope or of milestones in `decisions.md`
 
 ## Checks
 
