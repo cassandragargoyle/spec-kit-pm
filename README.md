@@ -4,7 +4,7 @@
 
 **AI-native project management specification kit for defining context, decisions, workflows, and validation in modern projects.**
 
-> **Part of [Portunix](https://github.com/cassandragargoyle/portunix).** The kit is consumed by the `portunix specpm` subcommand — the executable surface (`portunix specpm init`, `portunix specpm check`, …) lives in the Portunix repository; this repository is the source of the templates, agent instructions, and workflows the subcommand uses.
+> **Part of [Portunix](https://github.com/cassandragargoyle/portunix), usable without it.** This repository holds the templates, data contracts, agent instructions, and workflows. Install them with the `specpm` CLI from this repository, or with `portunix specpm` if you use Portunix — see [Get Started](#1-install-the-kit-and-create-a-project). Optional [reference scripts](scripts/README.md) support individual templates.
 >
 > **Status:** early stage. The repository structure (templates, agents, workflows, profiles, examples) is in place as skeletons — concrete templates and agent prompts are still to be filled in. See [Roadmap](#roadmap).
 
@@ -19,6 +19,8 @@ It is designed for the AI era, where:
 * AI generates plans, tasks, and code
 * Humans focus on **context, decisions, and validation**
 * Projects are driven by **specs, not tickets**
+
+It also supports projects run in the established way, with a charter, a task board, and meeting minutes, and lets them [move to specs step by step](#already-running-a-project-the-classical-way).
 
 ---
 
@@ -46,6 +48,8 @@ When reality changes, you update the spec — not a hundred tickets — and
 regenerate the downstream artifacts. The Charter's Initiation gate keeps
 the whole chain anchored to a real mandate: no spec, no plan.
 
+New to Charters? See [what a Project Charter is](docs/project-charter.md), with a picture and an example.
+
 This is not a software-only idea. Outside software, project management has
 always been document-driven: contracts, charters, and bills of quantities
 were the binding source from which plans were derived — the project
@@ -58,6 +62,29 @@ artifacts consistent with the specification. Mind the limit, though — in
 non-software projects "executable" means the spec generates the
 *management* artifacts; the delivery itself remains physical work,
 validated by humans through acceptance records.
+
+---
+
+## Already Running a Project the Classical Way?
+
+You do not have to change the method to start. Charters, specifications,
+task boards, and meeting minutes have proven themselves for decades, and
+the kit supports them as they are. Keep your board and your meetings, add
+the kit next to them, and move on only when the next step pays off:
+
+| Stage | Who leads | What you gain |
+| ----- | --------- | ------------- |
+| 1. `anchored` | Your task board | A confirmed mandate, usable minutes, registered sources |
+| 2. `traceable` | Your task board | Every open task and decision has a known reason |
+| 3. `spec-led` | The specification | Changes start in one place; AI proposes board updates |
+| 4. `spec-driven` | The specification | Plan, risks, and reports are generated |
+
+* **Nothing stops and nothing is migrated in bulk.** The Charter is written
+  from the contract you already have.
+* **You may stop at any stage.** For a delivery of hardware or services,
+  `traceable` is often the right place to stay.
+
+The whole procedure is in [Gradual adoption](workflows/gradual-adoption.md), with templates for [minutes](templates/meetings/minutes.md) and the [task board](templates/tasks/task-board.md).
 
 ---
 
@@ -84,11 +111,22 @@ validated by humans through acceptance records.
 
 * **Templates**
 
-  * Project spec
+  * [Project Charter](templates/project/charter.md) and [project spec](templates/project/specification.md)
   * Roadmap
   * Risk register
-  * Decision log (ADR-like)
+  * [Decision log](templates/decisions/decision-log.md) (ADR-like)
+  * Meeting minutes
+  * Task board convention — for the tool you already use
+  * Source register — permanent codes for the documents decisions stand on
+  * Instruction registry — permanent identifiers of methodology rules
   * KPI / success metrics
+
+* **[Project principles](principles/README.md)**
+
+  * Ways of working a project commits to, with steps, checks, and a record
+  * [Copy & Adapt](principles/copy-and-adapt.md) (draft) — Identify → Copy → Adapt → Validate → Standardize
+  * [AI-Dominant Project](principles/ai-dominant.md) (draft) — Frame → Data → Prove → Build → Introduce → Operate
+  * Ask for them in plain words when starting a project: *“an AI project, and Copy & Adapt, because a similar one was delivered in …”*
 
 * **AI Agent Instructions**
 
@@ -100,8 +138,17 @@ validated by humans through acceptance records.
 * **Workflows**
 
   * Spec → Plan → Execution → Validation
+  * Gradual adoption for projects already running
   * AI-assisted task generation
   * Continuous reporting
+
+* **Data contracts**
+
+  * [JSON Schemas](contracts/README.md) of the files agents, scripts, and Portunix exchange
+
+* **Reference scripts (optional)**
+
+  * [Tools](scripts/README.md) for sources, correspondence, and methodology rules
 
 * **Profiles (optional)**
 
@@ -120,6 +167,12 @@ spec-kit-pm/
     risks/
     decisions/
     kpi/
+    meetings/
+    tasks/
+    sources/
+    methodology/
+  principles/
+  contracts/
   agents/
     pm.md
     reviewer.md
@@ -131,65 +184,66 @@ spec-kit-pm/
   profiles/
     example-company/
   examples/
+  scripts/
+    python/
+  src/
+    specify_cli/
+  tests/
+  docs/
+    adr/
 ```
 
 ---
 
 ## Get Started
 
-### 1. Install Portunix (which ships `specpm`)
+### 1. Install the kit and create a project
 
-> **Status:** the `portunix specpm` subcommand is **planned** — see [Roadmap](#roadmap). The commands in this section are the **specified UX** that will work once the subcommand ships. Until then, use *Option 2: Manual setup* below.
->
-> **Important:** there is no standalone `specpm` binary. The PM tooling is delivered exclusively as a Portunix subcommand. Templates, agent instructions, and workflows live in this repository; the executable surface lives in [Portunix](https://github.com/cassandragargoyle/portunix).
+There are two ways. Pick one per project, do not combine them.
 
-Choose your preferred installation method:
+| | Option A: `specpm` | Option B: `portunix specpm` |
+| --- | ------------------ | --------------------------- |
+| For whom | Everyone | [Portunix](https://github.com/cassandragargoyle/portunix) users: nothing else to install |
+| Needs | Python 3.11+, [uv](https://docs.astral.sh/uv/) | Portunix |
+| Agents | Claude Code, GitHub Copilot, Gemini CLI | Claude Code |
+| Kit is copied to | `.pm-spec/` | `.specpm/` |
+| First command in the agent | `/specpm-init` (Copilot `/specpm.init`, Gemini `/specpm:init`) | `/specpm.init` |
 
-#### Option 1: Install Portunix (recommended)
-
-Install Portunix from its official release artefacts (see the [Portunix Quick Install](https://github.com/cassandragargoyle/portunix#quick-install) section for the latest version, supported platforms, and offline / air-gapped install path). After installation, `portunix specpm` is available immediately — there is nothing extra to install for the PM tooling.
-
-Verify:
-
-```bash
-portunix version
-portunix specpm version
-```
-
-Use the tool:
+#### Option A: `specpm` (general)
 
 ```bash
-# Create a new project
-portunix specpm init <PROJECT_NAME>
-
-# Or initialize inside an existing repo
-portunix specpm init . --agent claude
-# or
-portunix specpm init --here --agent claude
-
-# Inspect detected agents and templates
-portunix specpm check
+uv tool install specpm-cli
+specpm init my-project --integration claude
+cd my-project
 ```
 
-Upgrade by upgrading Portunix itself (follow the upgrade instructions in the Portunix README).
+> **Work in progress:** `specpm-cli` is not published on PyPI yet, so the first command does not work for now. Until then, install it from GitHub: `uv tool install specpm-cli --from git+https://github.com/CassandraGargoyle/spec-kit-pm.git`
 
-#### Option 2: Manual setup (works today)
+For Copilot or Gemini use `--integration copilot` or `--integration gemini`. `specpm check` shows what is available.
 
-While the `portunix specpm` subcommand is in development, vendor the kit directly into your repo and drive it from your AI agent:
+#### Option B: `portunix specpm` (for Portunix users)
 
 ```bash
-# As a git submodule (recommended — easy upstream sync)
-git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec
-
-# Or shallow clone if you don't want the submodule overhead
-git clone --depth 1 https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec
-
-# Or simply copy the templates/, agents/, and workflows/ directories into your project
+portunix specpm init my-project --integration claude
+cd my-project
 ```
 
-#### Option 3: Enterprise / air-gapped installation
+It also prepares an empty Charter draft in `specs/project/my-project/`. `portunix specpm check` shows the state of the project. If you do not have Portunix yet, see its [Quick Install](https://github.com/cassandragargoyle/portunix#quick-install).
 
-For environments without access to GitHub release artefacts, mirror Portunix's release bundle internally and install it from the mirror — see the Portunix README for the supported air-gapped / offline install path. There is no separate air-gapped channel for the kit; bundling Portunix bundles `specpm` with it.
+#### Next
+
+Start your agent in the project, run the first command from the table, and continue with [step 2](#2-initiate-the-project-initiation-gate).
+
+To add the kit to an existing repository, run `init .` inside it instead of `init my-project`. Option A keeps existing files unless you add `--force`. Option B replaces existing `/specpm.*` commands in `.claude/commands/` and appends one line to `CLAUDE.md`.
+
+#### Special cases
+
+* **Without installing (A):** `uvx --from git+https://github.com/CassandraGargoyle/spec-kit-pm.git specpm init my-project --integration claude`
+* **From a checkout of the kit (A):** `uv tool install --editable .` in its root; changes in the source take effect at once
+* **As a git submodule (A)**, to pin and sync the kit: `git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec`, then `specpm init . --integration claude`; the submodule itself is never changed
+* **Offline (A):** build the package with `uv build` and install the resulting wheel; it contains the whole kit. Its dependencies must come from your internal package index.
+* **Offline or from a fork (B):** `portunix specpm init my-project --integration claude --source <absolute path to the kit>`
+* **By hand:** copy `templates/`, `principles/`, `contracts/`, `agents/`, `commands/`, and `workflows/` to `.pm-spec/` and write the adapter according to [`commands/README.md`](commands/README.md)
 
 ---
 
@@ -349,6 +403,8 @@ regenerated whenever the spec changes; change management collapses into a
 spec edit plus a decision-log entry), the PM shifts from task dispatcher
 to context architect, decision maker, and validator, and methodologies
 shrink to a small set of enforceable gates — everything else is generated.
+This is a direction, not an entry condition: a running project gets there
+[stage by stage](#already-running-a-project-the-classical-way).
 
 One honest caveat: physical deliveries (hardware, services, construction)
 keep human pace — suppliers, regulation, customer acceptance — so the
@@ -386,9 +442,11 @@ It is a **specification layer above your tools**.
 
 ## Roadmap
 
-* [ ] First template set (project spec, decision log, risk register)
+* [x] Templates: project spec, decision log
+* [ ] Templates: risk register, KPIs
 * [ ] Initial AI agent instructions (PM, reviewer)
-* [ ] `portunix specpm` subcommand in [Portunix](https://github.com/cassandragargoyle/portunix) — `init` / `check` / `version` actions (see [Get Started](#get-started))
+* [ ] Publish `specpm-cli` on PyPI
+* [x] `portunix specpm` subcommand in [Portunix](https://github.com/cassandragargoyle/portunix) — `init` / `check` / `version` actions (see [Get Started](#get-started))
 * [ ] Slash-command bundles (`/specpm.spec`, `/specpm.plan`, `/specpm.risks`, `/specpm.review`, `/specpm.report`) for Claude Code, Copilot, and other agents
 * [ ] AI-native validation pipelines
 * [ ] Integration with [github/spec-kit](https://github.com/github/spec-kit) (dev companion)

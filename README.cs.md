@@ -7,7 +7,7 @@
 
 **AI-nativní specifikační sada pro řízení projektů — definice kontextu, rozhodnutí, workflow a validace v moderních projektech.**
 
-> **Součást [Portunixu](https://github.com/cassandragargoyle/portunix).** Kit konzumuje subcommand `portunix specpm` — spustitelná vrstva (`portunix specpm init`, `portunix specpm check`, …) žije v repozitáři Portunix; tento repozitář je zdrojem šablon, instrukcí pro agenty a workflow, které subcommand používá.
+> **Součást [Portunixu](https://github.com/cassandragargoyle/portunix), použitelná i bez něj.** Tento repozitář obsahuje šablony, datové kontrakty, instrukce pro agenty a workflow. Nainstalujete je pomocí CLI `specpm` z tohoto repozitáře, nebo příkazem `portunix specpm`, pokud Portunix používáte — viz [Začínáme](#1-instalace-kitu-a-založení-projektu). Jednotlivé šablony podporují volitelné [referenční skripty](scripts/README.md).
 >
 > **Stav:** raná fáze. Struktura repozitáře (templates, agents, workflows, profiles, examples) existuje jako kostra — konkrétní šablony a prompty agentů se teprve doplňují. Viz [Roadmapa](#roadmapa).
 
@@ -22,6 +22,8 @@ Je navržen pro éru AI, kde:
 * AI generuje plány, úkoly a kód
 * Lidé se soustředí na **kontext, rozhodnutí a validaci**
 * Projekty řídí **specifikace, ne tikety**
+
+Podporuje i projekty řízené osvědčeným způsobem, tedy s charterem, task boardem a zápisy z porad, a umožňuje jim [přecházet na specifikace postupně](#už-vedete-projekt-klasickým-způsobem).
 
 ---
 
@@ -48,18 +50,42 @@ Když se realita změní, aktualizujete specifikaci — ne stovku tiketů —
 a odvozené artefakty se přegenerují. Iniciační brána Charteru drží celý
 řetězec ukotvený ke skutečnému mandátu: bez specifikace není plán.
 
+Nevíte, co si pod Charterem představit? Podívejte se, [co je Project Charter](docs/project-charter.cs.md), s obrázkem a příkladem.
+
 Nejde o myšlenku jen pro software. Mimo software bylo projektové řízení
 vždy dokumentově řízené: smlouvy, chartery a výkazy výměr byly závazným
 zdrojem, ze kterého se plány odvozovaly — project charter a iniciační
 dokumentace etablovaných metodik. „Tikety na prvním místě" jsou nedávný
-import ze softwarové
-kultury a jejich známý problém je board, který se postupně utrhne od
-smlouvy. Pro dodávky hardwaru a služeb je tedy spec-driven PM návratem
+import ze softwarové kultury a jejich známý problém je board, který se postupně
+utrhne od smlouvy. Pro dodávky hardwaru a služeb je tedy spec-driven PM návratem
 k této tradici s jednou změnou: AI udržuje odvozené artefakty konzistentní
 se specifikací. Pozor ale na hranici — u ne-softwarových projektů
 „vykonatelná" znamená, že specifikace generuje *řídicí* artefakty;
 dodávka samotná zůstává fyzickou prací, kterou validují lidé
 akceptačními protokoly.
+
+---
+
+## Už vedete projekt klasickým způsobem?
+
+Abyste mohli začít, nemusíte měnit způsob řízení. Chartery, specifikace,
+task boardy a zápisy z porad se osvědčily po desetiletí a kit je podporuje
+tak, jak jsou. Board i porady si nechte, kit přidejte vedle nich a dál
+postupujte, až když se další krok vyplatí:
+
+| Stupeň | Co je rozhodující | Co získáte |
+| ------ | ----------------- | ---------- |
+| 1. `anchored` (ukotvený) | Váš task board | Potvrzený mandát, použitelné zápisy, evidované zdroje |
+| 2. `traceable` (dohledatelný) | Váš task board | U každého otevřeného úkolu a rozhodnutí je znám důvod |
+| 3. `spec-led` (vedený specifikací) | Specifikace | Změny začínají na jednom místě, AI navrhuje úpravy boardu |
+| 4. `spec-driven` (řízený specifikací) | Specifikace | Plán, rizika a reporty se generují |
+
+* **Nic se nezastavuje a nic se hromadně nemigruje.** Charter vznikne ze
+  smlouvy, kterou už máte.
+* **Zůstat můžete na kterémkoli stupni.** Pro dodávku hardwaru nebo služeb
+  je často správným cílem `traceable`.
+
+Celý postup je v dokumentu [Gradual adoption](workflows/gradual-adoption.md), k němu patří šablony [zápisu z porady](templates/meetings/minutes.md) a [task boardu](templates/tasks/task-board.md).
 
 ---
 
@@ -86,11 +112,22 @@ akceptačními protokoly.
 
 * **Šablony**
 
-  * Projektová specifikace
+  * [Project Charter](templates/project/charter.md) a [projektová specifikace](templates/project/specification.md)
   * Roadmapa
   * Registr rizik
-  * Decision log (ve stylu ADR)
+  * [Decision log](templates/decisions/decision-log.md) (ve stylu ADR)
+  * Zápis z porady
+  * Konvence pro task board — pro nástroj, který už používáte
+  * Registr zdrojů — trvalé kódy dokumentů, o které se rozhodnutí opírají
+  * Registr instrukcí — trvalé identifikátory pravidel metodik
   * KPI / metriky úspěchu
+
+* **[Projektové principy](principles/README.cs.md)**
+
+  * Způsoby práce, ke kterým se projekt zaváže, s kroky, kontrolami a záznamem
+  * [Copy & Adapt](principles/copy-and-adapt.cs.md) (koncept) — Identifikace → Převzetí → Přizpůsobení → Ověření → Standardizace
+  * [AI-Dominant Project](principles/ai-dominant.cs.md) (koncept) — Vymezení → Data → Průkaz → Vybudování → Zavedení → Provoz
+  * Při zakládání projektu o ně stačí říct běžnou větou: *„chci AI projekt a Copy & Adapt, protože podobný už byl realizován v …“*
 
 * **Instrukce pro AI agenty**
 
@@ -102,8 +139,17 @@ akceptačními protokoly.
 * **Workflow**
 
   * Specifikace → Plán → Exekuce → Validace
+  * Postupný přechod pro už běžící projekty
   * AI-asistované generování úkolů
   * Průběžné reportování
+
+* **Datové kontrakty**
+
+  * [JSON schémata](contracts/README.md) souborů, které si předávají agenti, skripty a Portunix
+
+* **Referenční skripty (volitelné)**
+
+  * [Nástroje](scripts/README.md) pro zdroje, korespondenci a pravidla metodik
 
 * **Profily (volitelné)**
 
@@ -122,6 +168,12 @@ spec-kit-pm/
     risks/
     decisions/
     kpi/
+    meetings/
+    tasks/
+    sources/
+    methodology/
+  principles/
+  contracts/
   agents/
     pm.md
     reviewer.md
@@ -133,63 +185,66 @@ spec-kit-pm/
   profiles/
     example-company/
   examples/
+  scripts/
+    python/
+  src/
+    specify_cli/
+  tests/
+  docs/
+    adr/
 ```
 
 ---
 
 ## Začínáme
 
-### 1. Instalace Portunixu (který přináší `specpm`)
+### 1. Instalace kitu a založení projektu
 
-> **Stav:** subcommand `portunix specpm` je **plánovaný** — viz [Roadmapa](#roadmapa). Příkazy v této sekci jsou **specifikované UX**, které bude fungovat po jeho vydání. Do té doby použijte *Variantu 2: Ruční instalace* níže.
->
-> **Důležité:** samostatná binárka `specpm` neexistuje. PM tooling je dodáván výhradně jako subcommand Portunixu. Šablony, instrukce agentů a workflow žijí v tomto repozitáři; spustitelná vrstva v [Portunixu](https://github.com/cassandragargoyle/portunix).
+Jsou dvě možnosti. Pro jeden projekt si vyberte jednu a nekombinujte je.
 
-#### Varianta 1: Instalace Portunixu (doporučeno)
+| | Varianta A: `specpm` | Varianta B: `portunix specpm` |
+| --- | -------------------- | ----------------------------- |
+| Pro koho | Pro každého | Pro uživatele [Portunixu](https://github.com/cassandragargoyle/portunix): nic dalšího se neinstaluje |
+| Vyžaduje | Python 3.11+, [uv](https://docs.astral.sh/uv/) | Portunix |
+| Agenti | Claude Code, GitHub Copilot, Gemini CLI | Claude Code |
+| Kit se zkopíruje do | `.pm-spec/` | `.specpm/` |
+| První příkaz v agentovi | `/specpm-init` (Copilot `/specpm.init`, Gemini `/specpm:init`) | `/specpm.init` |
 
-Nainstalujte Portunix z oficiálních release artefaktů (aktuální verze, podporované platformy a offline/air-gapped postup viz [Portunix Quick Install](https://github.com/cassandragargoyle/portunix#quick-install)). Po instalaci je `portunix specpm` k dispozici okamžitě.
-
-Ověření:
-
-```bash
-portunix version
-portunix specpm version
-```
-
-Použití:
+#### Varianta A: `specpm` (obecná)
 
 ```bash
-# Vytvoření nového projektu
-portunix specpm init <NAZEV_PROJEKTU>
-
-# Nebo inicializace v existujícím repu
-portunix specpm init . --agent claude
-# nebo
-portunix specpm init --here --agent claude
-
-# Kontrola detekovaných agentů a šablon
-portunix specpm check
+uv tool install specpm-cli
+specpm init my-project --integration claude
+cd my-project
 ```
 
-Upgrade probíhá upgradem samotného Portunixu.
+> **Na tomto se ještě pracuje:** `specpm-cli` zatím není zveřejněné na PyPI, takže první příkaz prozatím nefunguje. Do té doby instalujte z GitHubu: `uv tool install specpm-cli --from git+https://github.com/CassandraGargoyle/spec-kit-pm.git`
 
-#### Varianta 2: Ruční instalace (funguje dnes)
+Pro Copilot nebo Gemini použijte `--integration copilot` nebo `--integration gemini`. `specpm check` ukáže, co je k dispozici.
 
-Dokud je subcommand `portunix specpm` ve vývoji, vendorujte kit přímo do svého repa a řiďte ho svým AI agentem:
+#### Varianta B: `portunix specpm` (pro uživatele Portunixu)
 
 ```bash
-# Jako git submodule (doporučeno — snadná synchronizace s upstreamem)
-git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec
-
-# Nebo mělký klon, pokud nechcete režii submodulu
-git clone --depth 1 https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec
-
-# Nebo prostě zkopírujte adresáře templates/, agents/ a workflows/ do projektu
+portunix specpm init my-project --integration claude
+cd my-project
 ```
 
-#### Varianta 3: Enterprise / air-gapped instalace
+Navíc připraví prázdný návrh Charteru v `specs/project/my-project/`. `portunix specpm check` ukáže stav projektu. Pokud Portunix ještě nemáte, postupujte podle [Quick Install](https://github.com/cassandragargoyle/portunix#quick-install).
 
-Pro prostředí bez přístupu k GitHub release artefaktům zrcadlete release bundle Portunixu interně a instalujte z něj — viz Portunix README. Samostatný air-gapped kanál pro kit neexistuje; s Portunixem přichází i `specpm`.
+#### Jak dál
+
+V projektu spusťte svého agenta, zadejte první příkaz z tabulky a pokračujte [krokem 2](#2-iniciace-projektu-iniciační-brána).
+
+Do existujícího repozitáře kit přidáte tak, že v něm místo `init my-project` spustíte `init .`. Varianta A existující soubory zachová, pokud nepřidáte `--force`. Varianta B nahradí existující příkazy `/specpm.*` v `.claude/commands/` a do `CLAUDE.md` připojí jeden řádek.
+
+#### Zvláštní případy
+
+* **Bez instalace (A):** `uvx --from git+https://github.com/CassandraGargoyle/spec-kit-pm.git specpm init my-project --integration claude`
+* **Z checkoutu kitu (A):** `uv tool install --editable .` v jeho kořeni; změny ve zdrojovém kódu se projeví hned
+* **Jako git submodule (A)**, pro připnutí a synchronizaci verze: `git submodule add https://github.com/CassandraGargoyle/spec-kit-pm.git .pm-spec`, pak `specpm init . --integration claude`; samotný submodul se nikdy nezmění
+* **Offline (A):** balíček sestavte příkazem `uv build` a nainstalujte vzniklý wheel; obsahuje celý kit. Závislosti musí dodat váš interní index balíčků.
+* **Offline nebo z forku (B):** `portunix specpm init my-project --integration claude --source <absolutní cesta ke kitu>`
+* **Ručně:** zkopírujte `templates/`, `principles/`, `contracts/`, `agents/`, `commands/` a `workflows/` do `.pm-spec/` a adaptér napište podle [`commands/README.md`](commands/README.md)
 
 ---
 
@@ -323,6 +378,8 @@ při každé změně specifikace; změnové řízení se smrskne na úpravu spec
 plus záznam v decision logu), PM se posouvá od dispečera úkolů
 k architektovi kontextu, rozhodovateli a validátorovi, a metodiky se
 scvrknou na malou sadu vymahatelných bran — vše ostatní se generuje.
+Je to směr, ne vstupní podmínka: běžící projekt se k němu dostane
+[po stupních](#už-vedete-projekt-klasickým-způsobem).
 
 Jedna poctivá výhrada: fyzické dodávky (hardware, služby, stavby) drží
 lidské tempo — dodavatelé, regulace, akceptace zákazníkem — takže tam
@@ -360,9 +417,11 @@ Je to **specifikační vrstva nad vašimi nástroji**.
 
 ## Roadmapa
 
-* [ ] První sada šablon (projektová specifikace, decision log, registr rizik)
+* [x] Šablony: projektová specifikace, decision log
+* [ ] Šablony: registr rizik, KPI
 * [ ] Úvodní instrukce AI agentů (PM, reviewer)
-* [ ] Subcommand `portunix specpm` v [Portunixu](https://github.com/cassandragargoyle/portunix) — akce `init` / `check` / `version`
+* [ ] Zveřejnit `specpm-cli` na PyPI
+* [x] Subcommand `portunix specpm` v [Portunixu](https://github.com/cassandragargoyle/portunix) — akce `init` / `check` / `version`
 * [ ] Balíčky slash commandů (`/specpm.spec`, `/specpm.plan`, `/specpm.risks`, `/specpm.review`, `/specpm.report`) pro Claude Code, Copilot a další agenty
 * [ ] AI-nativní validační pipeline
 * [ ] Integrace s [github/spec-kit](https://github.com/github/spec-kit) (vývojový společník)
