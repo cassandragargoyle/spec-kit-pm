@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="t d" lang="en" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">What is a Project Charter?</title>
+<desc id="d">A contract and a sponsor lead to a one-page Project Charter. Once the sponsor approves it, the specification, plan, risks and tasks may follow.</desc>
+<rect width="1200" height="800" rx="12" fill="#f5f7f9"/>
+<text x="40" y="58" font-size="32" fill="#1c2733" font-weight="700" text-anchor="start">What is a Project Charter?</text>
+<text x="40" y="90" font-size="18" fill="#5b6875" font-weight="400" text-anchor="start">One page that says why the project exists, who is accountable for it, and where its limits are.</text>
+<text x="40" y="152" font-size="14" fill="#5b6875" font-weight="700" text-anchor="start" letter-spacing="1">BEFORE</text>
+<rect x="40" y="256" width="230" height="84" rx="8" fill="#fff" stroke="#cfd7df"/>
+<text x="58" y="292" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Contract or mandate</text>
+<text x="58" y="317" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">why we may start</text>
+<path d="M270 298 H296 V418 H322" fill="none" stroke="#8a97a4" stroke-width="2"/>
+<rect x="40" y="376" width="230" height="84" rx="8" fill="#fff" stroke="#cfd7df"/>
+<text x="58" y="412" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Sponsor</text>
+<text x="58" y="437" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">who wants it and pays</text>
+<path d="M270 418 H296 V418 H322" fill="none" stroke="#8a97a4" stroke-width="2"/>
+<rect x="40" y="496" width="230" height="84" rx="8" fill="#fff" stroke="#cfd7df"/>
+<text x="58" y="532" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Idea of the result</text>
+<text x="58" y="557" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">often different for each person</text>
+<path d="M270 538 H296 V418 H322" fill="none" stroke="#8a97a4" stroke-width="2"/>
+<path d="M320 411 L332 418 L320 425 Z" fill="#8a97a4"/>
+<rect x="340" y="124" width="520" height="596" rx="6" fill="#fff" stroke="#1f5fa8" stroke-width="2"/>
+<text x="364" y="158" font-size="14" fill="#1f5fa8" font-weight="700" text-anchor="start" letter-spacing="1.5">PROJECT CHARTER</text>
+<text x="364" y="188" font-size="22" fill="#1c2733" font-weight="700" text-anchor="start">Smart home installation</text>
+<text x="836" y="158" font-size="14" fill="#5b6875" font-weight="400" text-anchor="end">example</text>
+<line x1="364" x2="836" y1="206" y2="206" stroke="#cfd7df"/>
+<text x="364" y="233" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">WHY</text>
+<text x="468" y="232" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">Goal</text>
+<text x="468" y="255" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Heating and lights controlled from one place</text>
+<text x="468" y="277" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">before the family moves in</text>
+<line x1="364" x2="836" y1="290" y2="290" stroke="#cfd7df"/>
+<text x="364" y="317" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">WHAT</text>
+<text x="468" y="316" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">Scope</text>
+<text x="468" y="339" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">+  Gateway, sensors, wall panel, training</text>
+<text x="468" y="361" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">–  Furniture, internet connection</text>
+<line x1="364" x2="836" y1="374" y2="374" stroke="#cfd7df"/>
+<text x="364" y="401" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">LIMITS</text>
+<text x="468" y="400" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">Constraints</text>
+<text x="468" y="423" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Budget 12,000 EUR, finished by 30 June</text>
+<line x1="364" x2="836" y1="434" y2="434" stroke="#cfd7df"/>
+<text x="364" y="461" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">SUCCESS</text>
+<text x="468" y="460" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">Success criteria</text>
+<text x="468" y="483" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Every room reaches the set temperature</text>
+<text x="468" y="505" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">within 60 minutes</text>
+<line x1="364" x2="836" y1="518" y2="518" stroke="#cfd7df"/>
+<text x="364" y="545" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">WHO</text>
+<text x="468" y="544" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">People</text>
+<text x="468" y="567" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Sponsor: John Doe</text>
+<text x="468" y="589" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Project Manager: Jane Doe  (exactly one)</text>
+<line x1="364" x2="836" y1="602" y2="602" stroke="#cfd7df"/>
+<text x="364" y="629" font-size="16" fill="#1f5fa8" font-weight="700" text-anchor="start">BASIS</text>
+<text x="468" y="628" font-size="14" fill="#5b6875" font-weight="600" text-anchor="start">Source authority</text>
+<text x="468" y="651" font-size="16.5" fill="#1c2733" font-weight="400" text-anchor="start">Installation contract, 10 April</text>
+<rect x="364" y="666" width="472" height="44" rx="6" fill="#e8f4ed" stroke="#1e7d4f"/>
+<path d="M382 689 l6 6 l12 -13" fill="none" stroke="#1e7d4f" stroke-width="3"/>
+<text x="412" y="694" font-size="17" fill="#1e7d4f" font-weight="700" text-anchor="start">Approved by the Sponsor</text>
+<text x="820" y="694" font-size="15" fill="#1e7d4f" font-weight="400" text-anchor="end" style="font-family:Consolas,monospace">status: active</text>
+<line x1="862" x2="956" y1="418" y2="418" stroke="#1e7d4f" stroke-width="2"/>
+<path d="M954 411 L966 418 L954 425 Z" fill="#1e7d4f"/>
+<rect x="872" y="402" width="72" height="32" rx="16" fill="#1e7d4f"/>
+<text x="908" y="423" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">GATE</text>
+<text x="970" y="152" font-size="14" fill="#1e7d4f" font-weight="700" text-anchor="start" letter-spacing="1">ONLY THEN</text>
+<rect x="970" y="206" width="200" height="84" rx="8" fill="#fff" stroke="#1e7d4f"/>
+<text x="988" y="242" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Specification</text>
+<text x="988" y="267" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">what exactly</text>
+<path d="M1070 290 V308" stroke="#1e7d4f" stroke-width="2"/><path d="M1063 306 L1070 316 L1077 306 Z" fill="#1e7d4f"/>
+<rect x="970" y="316" width="200" height="84" rx="8" fill="#fff" stroke="#1e7d4f"/>
+<text x="988" y="352" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Plan</text>
+<text x="988" y="377" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">when and in what order</text>
+<path d="M1070 400 V418" stroke="#1e7d4f" stroke-width="2"/><path d="M1063 416 L1070 426 L1077 416 Z" fill="#1e7d4f"/>
+<rect x="970" y="426" width="200" height="84" rx="8" fill="#fff" stroke="#1e7d4f"/>
+<text x="988" y="462" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Risks</text>
+<text x="988" y="487" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">what may go wrong</text>
+<path d="M1070 510 V528" stroke="#1e7d4f" stroke-width="2"/><path d="M1063 526 L1070 536 L1077 526 Z" fill="#1e7d4f"/>
+<rect x="970" y="536" width="200" height="84" rx="8" fill="#fff" stroke="#1e7d4f"/>
+<text x="988" y="572" font-size="17" fill="#1c2733" font-weight="600" text-anchor="start">Tasks</text>
+<text x="988" y="597" font-size="15" fill="#5b6875" font-weight="400" text-anchor="start">who does what</text>
+<text x="600" y="766" font-size="18" fill="#1c2733" font-weight="600" text-anchor="middle">The Charter is not a plan or a task list. It is the agreement they are derived from.</text>
+</svg>
