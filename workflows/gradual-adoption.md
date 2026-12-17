@@ -110,4 +110,3 @@ The current stage is in the Charter, field `adoption_stage`. A Charter without t
 ## References
 
 - [Project initiation](project-initiation.md), [PM agent](../agents/pm.md#adoption-stage)
-- [ADR-0004](../docs/adr/0004-support-classical-projects.md)

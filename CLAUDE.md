@@ -31,7 +31,6 @@ spec-kit-pm/
     python/
   src/specify_cli/  the specpm CLI (see CLI)
   tests/            tests of the CLI, scripts, and contracts
-  docs/adr/         decisions about the kit itself
   docs/             explanations of concepts, English with a Czech translation (<name>.cs.md)
   docs/images/      illustrations, one SVG per language: <name>.<lang>.svg
   .markdownlint*.jsonc   Markdown linting configuration
@@ -68,7 +67,7 @@ One file per project principle in `principles/`, in the format given by [princip
 
 ### Contracts
 
-`contracts/` holds JSON Schemas of the machine-readable artifacts — see [contracts/README.md](contracts/README.md) and [ADR-0002](docs/adr/0002-data-contracts.md).
+`contracts/` holds JSON Schemas of the machine-readable artifacts — see [contracts/README.md](contracts/README.md).
 
 - The template owns meaning and rules, the contract owns structure. Change both together.
 - A machine-readable artifact without a contract is not finished.
@@ -76,7 +75,7 @@ One file per project principle in `principles/`, in the format given by [princip
 
 ### Scripts
 
-Scripts are allowed only as **reference tools for the kit's templates** — see [ADR-0001](docs/adr/0001-allow-reference-scripts.md) for the reasons.
+Scripts are allowed only as **reference tools for the kit's templates**.
 
 - The template (or its schema) is normative. Every methodology MUST be usable without its script; where the two disagree, the template wins.
 - A script does one job on one artifact type. Installing and checking the kit belongs to the CLI.
@@ -88,9 +87,9 @@ Scripts are allowed only as **reference tools for the kit's templates** — see 
 
 ### CLI
 
-`specpm` in `src/specify_cli/` is the reference implementation of the installer specified in [commands/README.md](commands/README.md) — see [ADR-0003](docs/adr/0003-python-cli.md). Run it with `uv run specpm`.
+`specpm` in `src/specify_cli/` is the reference implementation of the installer specified in [commands/README.md](commands/README.md). Run it with `uv run specpm`.
 
-- `portunix specpm` is a second, independent implementation with the same main options; ADR-0003 lists where they still differ. Change the specification first, then both.
+- `portunix specpm` is a second, independent implementation with the same main options. They still differ in the kit directory (`.pm-spec/` and `.specpm/`), the naming and number of agent commands, and in that Portunix replaces existing command files. Change the specification first, then both.
 - A new top-level file or directory adopters need goes to both `KIT_ITEMS` in `_assets.py` and `force-include` in `pyproject.toml`.
 - A new command specification in `commands/` gets its agent adapters automatically, from its `## Intent` section.
 

@@ -1,8 +1,7 @@
 # Reference Scripts
 
 Optional tools for the kit's templates. The templates and [contracts](../contracts/README.md)
-are normative; everything here can be done by hand or by another tool. See
-[ADR-0001](../docs/adr/0001-allow-reference-scripts.md).
+are normative; everything here can be done by hand or by another tool.
 
 Scripts are grouped by language as in [github/spec-kit](https://github.com/github/spec-kit);
 so far there is only `python/`. Requires [uv](https://docs.astral.sh/uv/).
