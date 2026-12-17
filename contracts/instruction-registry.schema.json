@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/instruction-registry.schema.json",
+  "title": "InstructionRegistry",
+  "description": "Permanent identifiers of methodology rules (MI-XNNN) and of the tests that verify them (MI-T-XNNN). Methodology: templates/methodology/instruction-registry.md",
+  "type": "object",
+  "required": ["title", "updated", "areas"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "const": 1, "description": "Major version of this contract; a missing value means 1" },
+    "title": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "scope": { "type": "string", "description": "What is numbered here and what is not" },
+    "updated": { "type": "string", "format": "date" },
+    "rules": { "type": "array", "items": { "type": "string" }, "description": "Allocation rules the adopting organisation adds to the template" },
+    "areas": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[0-9A-Z]$" },
+      "additionalProperties": { "$ref": "#/$defs/area" }
+    }
+  },
+  "$defs": {
+    "counters": {
+      "type": "object",
+      "required": ["MI", "MI-T"],
+      "additionalProperties": false,
+      "properties": {
+        "MI": { "type": "integer", "minimum": 0 },
+        "MI-T": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "area": {
+      "type": "object",
+      "required": ["name", "documents", "next_free", "instructions", "tests"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "role": { "type": "string" },
+        "methodology": { "type": "string" },
+        "documents": { "type": "array", "minItems": 1, "items": { "type": "string" }, "description": "Methodologies of the area, paths from the repository root" },
+        "next_free": { "$ref": "#/$defs/counters", "description": "Next number to issue" },
+        "counts": { "$ref": "#/$defs/counters", "description": "Registered entries including retired ones" },
+        "notes": { "type": "array", "items": { "type": "string" }, "description": "Dated reasons of larger changes" },
+        "instructions": { "type": "array", "items": { "$ref": "#/$defs/instruction" } },
+        "tests": { "type": "array", "items": { "$ref": "#/$defs/test" } }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": ["id", "section", "statement", "line"],
+      "properties": {
+        "section": { "type": "string", "description": "Heading the rule stands under" },
+        "statement": { "type": "string", "minLength": 1, "description": "Short statement; the full wording stays in the methodology" },
+        "line": { "type": ["integer", "null"], "minimum": 1, "description": "Position in the document; null until the rule is written there" },
+        "document": { "type": "integer", "minimum": 0, "description": "Index into documents; default 0" },
+        "status": { "enum": ["active", "retired"], "description": "Default active" }
+      }
+    },
+    "instruction": {
+      "$ref": "#/$defs/entry",
+      "unevaluatedProperties": false,
+      "properties": { "id": { "type": "string", "pattern": "^MI-[0-9A-Z][0-9]{3}$" } }
+    },
+    "test": {
+      "$ref": "#/$defs/entry",
+      "unevaluatedProperties": false,
+      "required": ["verifies"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^MI-T-[0-9A-Z][0-9]{3}$" },
+        "verifies": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^MI-[0-9A-Z][0-9]{3}$" } }
+      }
+    }
+  }
+}

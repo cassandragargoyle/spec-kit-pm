@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/correspondence-message.schema.json",
+  "title": "CorrespondenceMessage",
+  "description": "Front matter of an e-mail converted to Markdown. The original message stays next to it under the same file name",
+  "type": "object",
+  "required": ["message_id", "from", "to", "cc", "subject", "date", "attachments"],
+  "additionalProperties": true,
+  "properties": {
+    "message_id": { "type": "string", "minLength": 1, "description": "Message-ID header, or sha256:<digest> of the original when the header is missing" },
+    "from": { "type": "string", "description": "Sender as Name <address>" },
+    "to": { "type": "string", "description": "Recipients separated by commas" },
+    "cc": { "type": "string" },
+    "subject": { "type": "string" },
+    "date": { "type": ["string", "null"], "format": "date-time", "description": "Time stated by the message, with its offset when known" },
+    "attachments": { "type": "array", "items": { "type": "string" }, "description": "File names only; inline pictures are left out" }
+  }
+}

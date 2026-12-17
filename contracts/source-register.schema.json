@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CassandraGargoyle/spec-kit-pm/main/contracts/source-register.schema.json",
+  "title": "SourceRegister",
+  "description": "Source register of one project. Single source of truth; the detailed and brief views are generated from it. Methodology: templates/sources/source-register.md",
+  "type": "object",
+  "required": ["version", "project", "updated", "settings", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "version": { "const": 1, "description": "Major version of this contract" },
+    "project": { "type": "string", "minLength": 1, "description": "project_id of the Charter" },
+    "updated": { "type": "string", "format": "date" },
+    "settings": { "$ref": "#/$defs/settings" },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } }
+  },
+  "$defs": {
+    "strings": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "condition": {
+      "type": "object",
+      "required": ["field", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "field": { "type": "string", "description": "Front matter key" },
+        "value": { "type": "string", "description": "Compared without case" }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "description": "Rules of the project. A missing key takes the default of the tool. Globs are relative to the project root",
+      "additionalProperties": false,
+      "properties": {
+        "codeWidth": { "type": "integer", "minimum": 2, "description": "Digits in a code, chosen once" },
+        "types": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/type" }, "description": "The first type whose paths match a document wins" },
+        "ignore": { "$ref": "#/$defs/strings", "description": "Globs of files that are never discovered" },
+        "records": { "type": "array", "items": { "$ref": "#/$defs/record" }, "description": "Files that refer to sources by code" },
+        "people": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Lower-case e-mail address to display name" },
+        "ownDomains": { "$ref": "#/$defs/strings", "description": "Mail domains whose e-mails are our own text" },
+        "ownPeople": { "$ref": "#/$defs/strings", "description": "Our people, for messages that carry only a name" },
+        "legacyPaths": { "$ref": "#/$defs/strings" },
+        "internalPaths": { "$ref": "#/$defs/strings" },
+        "internalWhen": { "type": "array", "items": { "$ref": "#/$defs/condition" } },
+        "restricted": { "type": "array", "items": { "$ref": "#/$defs/restriction" }, "description": "Documents that must not be registered" },
+        "forbiddenInLabels": { "$ref": "#/$defs/strings", "description": "Regular expressions a shared label must not match" },
+        "wording": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Replaces English wording of the generated views" }
+      }
+    },
+    "type": {
+      "type": "object",
+      "required": ["prefix", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "prefix": { "type": "string", "pattern": "^[A-Z]+(-[A-Z]+)*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "paths": { "$ref": "#/$defs/strings", "description": "Globs; a type without paths takes every other document" },
+        "discover": { "type": "boolean", "description": "sync registers every matching document, not only cited ones" },
+        "label": { "enum": ["title", "party", "sequence"], "description": "How the neutral label is built" },
+        "labelText": { "type": "string", "description": "Opening words of party and sequence labels" },
+        "internal": { "type": "boolean" }
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": ["glob"],
+      "additionalProperties": false,
+      "properties": {
+        "glob": { "type": "string", "description": "JSON or Markdown files" },
+        "idField": { "type": "string", "description": "JSON key naming the record that holds the reference; default id" }
+      }
+    },
+    "restriction": {
+      "type": "object",
+      "required": ["field", "value", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "field": { "type": "string" },
+        "value": { "type": "string" },
+        "reason": { "type": "string", "minLength": 1 },
+        "wholeFolderIn": { "$ref": "#/$defs/strings", "description": "In folders matching these globs the restriction covers every file of the folder" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["code", "date", "title", "party", "own", "path", "files", "internal", "extracted", "label", "validity", "note", "registeredAt"],
+      "additionalProperties": false,
+      "properties": {
+        "code": { "type": "string", "pattern": "^[A-Z]+(-[A-Z]+)*-[0-9]{2,}$", "description": "Permanent, never changed or reused" },
+        "date": { "type": ["string", "null"], "format": "date", "description": "Date of the document" },
+        "title": { "type": "string", "description": "Internal title, e.g. subject of the e-mail" },
+        "party": { "type": "string", "description": "Author or sender; empty when unknown" },
+        "own": { "type": "boolean", "description": "Our own text, not evidence of a fact" },
+        "path": { "type": "string", "minLength": 1, "description": "Main file from the project root; may change when the file moves" },
+        "files": { "$ref": "#/$defs/strings", "description": "Original and its conversions" },
+        "internal": { "type": "boolean", "description": "Left out of the brief view" },
+        "extracted": { "type": "boolean", "description": "A text version exists" },
+        "label": { "type": "string", "minLength": 1, "description": "Neutral label for the brief view, without a date" },
+        "validity": { "enum": ["active", "legacy"] },
+        "note": { "type": "string", "description": "Limits of the source" },
+        "registeredAt": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}
