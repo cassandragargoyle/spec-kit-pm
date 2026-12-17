@@ -9,6 +9,8 @@ Every project managed with `spec-kit-pm` MUST have a **Project Charter** at `spe
 - what is in and out of scope,
 - what success looks like.
 
+For an introduction with a picture see [What is a Project Charter](../../docs/project-charter.md).
+
 The Charter is the **Initiation gate** for every project. It is enforced by the [PM agent preflight](../../agents/pm.md) and produced as the first step of the [project-initiation workflow](../../workflows/project-initiation.md).
 
 **Why YAML front-matter + Markdown body:**
@@ -28,6 +30,8 @@ The Charter is the **Initiation gate** for every project. It is enforced by the 
 | `sponsor` | yes | string | Person or entity authorising the work. |
 | `source_authority` | yes | string | Reference to contract, mandate, or formal decision establishing the project. |
 | `authoring_party` | yes | enum | One of `customer`, `supplier`, `internal`, `joint`. Identifies which side of the `source_authority` is authoring this Charter. For single-organisation projects (no counterparty) use `internal`. |
+| `adoption_stage` | no | enum | One of `anchored`, `traceable`, `spec-led`, `spec-driven`; default `spec-driven`. Says whether the task board or the specification leads — see [Gradual adoption](../../workflows/gradual-adoption.md). |
+| `principles` | no | list | Identifiers of the [project principles](../../principles/README.md) the project commits to, e.g. `[copy-and-adapt]`. |
 | `created` | yes | ISO date | `YYYY-MM-DD`. |
 | `updated` | yes | ISO date | `YYYY-MM-DD`. Bumped on every Charter edit. |
 | `artifact_directory` | yes | string | Repo-relative path. By convention `specs/project/<project_id>/`. |
@@ -46,6 +50,9 @@ Optional but recommended:
 
 - **Risks summary** — top 3-5 risks (the full register lives in `risks.md`).
 - **Open questions** — for sponsor sign-off.
+- **Principles** — why each principle in `principles` was chosen. REQUIRED when the field is used.
+- **Specification** — link to `spec.md` when the project has a separate [specification](specification.md).
+- **Existing management** — where the task board and the current plan are. REQUIRED when `adoption_stage` is `anchored` or `traceable`.
 
 **Stakeholders convention.** The Stakeholders section is the project's **people register**: every person who participates in the project or holds a role in it MUST be listed — not only Sponsor and Project Manager, but also team members, customer contacts, subcontractor representatives, consultants, and any other named participant. Each row records at minimum name, role, and contact (email and/or phone). The table MUST be kept current as people join or leave the project; update it (and bump `updated`) whenever the cast changes.
 

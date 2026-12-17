@@ -4,9 +4,8 @@ Agent-agnostic specification of the project-initiation command. Agent
 bundles (Claude Code skill, GitHub Copilot prompt, Gemini command, …) are
 **adapters** of this specification — they translate it into the host
 agent's command format but MUST NOT change the procedure, the gate rules,
-or the outputs. The planned `portunix specpm init` subcommand will generate
-these adapters; until it exists, adapters are hand-authored and MUST link
-back to this file.
+or the outputs. `specpm init` generates these adapters; hand-authored ones
+MUST link back to this file.
 
 ## Intent
 
@@ -41,6 +40,16 @@ for confirmation instead.
    [Stakeholders convention](../templates/project/charter.md). An empty
    answer is legal at initiation — the register is then just Sponsor and
    PM — but the section MUST be kept current as people join or leave.
+7. **Running project** — ask whether the project is already under way. If
+   so, propose `adoption_stage: anchored`, ask where the task board and the
+   current plan are, and follow
+   [Gradual adoption](../workflows/gradual-adoption.md).
+8. **Principles** — when the request names any, in whatever words,
+   process them by
+   [Asking for principles](../principles/README.md#asking-for-principles),
+   including an earlier project given as the original. Otherwise offer
+   those of the catalogue whose *Use when* fits, with the reason. None is
+   a valid answer.
 
 ## Procedure
 
@@ -55,10 +64,12 @@ for confirmation instead.
    `documents/` subdirectory is RECOMMENDED; it is an extension of, not a
    replacement for, the required layout). Produce a Markdown conversion
    alongside each binary document so agents can read it.
-5. Run org-profile extensions, if the adopting org's profile
+5. For each chosen principle create its record in
+   `<artifact_directory>/principles/<id>.md`.
+6. Run org-profile extensions, if the adopting org's profile
    (`profiles/<org>/`) defines additional initiation questions, fields, or
    registries.
-6. Report the result: created files, and the open items still blocking the
+7. Report the result: created files, and the open items still blocking the
    Initiation gate (`status: active` requires a named PM, Sponsor, and
    source authority — see the
    [PM agent preflight](../agents/pm.md#preflight-initiation-gate)).

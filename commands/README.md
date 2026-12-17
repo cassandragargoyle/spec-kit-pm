@@ -11,20 +11,20 @@ The model follows [github/spec-kit](https://github.com/github/spec-kit):
 the kit stores agent-neutral command specifications, and an installer
 generates the per-agent command bundle for the agent the adopter chooses.
 
-- **Installer (planned):** `portunix specpm init <project> --ai <agent>` —
+- **Installer:** `specpm init <project> --integration <agent>` (alias `--agent`), or
+  `portunix specpm init` for Portunix users —
   the spec-kit-pm counterpart of spec-kit's
-  `specify init <project> --integration <agent>`. It will detect installed
-  agents, default sensibly, and unpack the chosen agent's adapter bundle
-  into the adopting repository.
-- **Until the installer exists:** adapters are hand-authored in the
-  adopting repository and MUST link back to the command specification they
-  adapt. Hand-authored adapters are replaced by generated ones once
-  `portunix specpm init` ships.
+  `specify init <project> --integration <agent>`. `specpm`
+  copies the kit to `.pm-spec/` and writes the chosen agent's adapters. Without
+  `--integration` it takes the only installed agent, or asks.
+- **Hand-authored adapters** are allowed, e.g. to add org-specific steps,
+  and MUST link back to the command specification they adapt. The
+  installer keeps existing adapters unless run with `--force`.
 
 ## Adapter Layout per Agent
 
 | Agent | Bundle location in the adopting repo | Naming |
-| -------------- | ------------------------------------------ | ------------------------- |
+| ----- | ------------------------------------ | ------ |
 | Claude Code | `.claude/skills/specpm-<cmd>/SKILL.md` (skills mode) or `.claude/commands/specpm.<cmd>.md` | `/specpm-<cmd>` / `/specpm.<cmd>` |
 | GitHub Copilot | `.github/prompts/specpm.<cmd>.prompt.md` | `/specpm.<cmd>` |
 | Gemini CLI | `.gemini/commands/specpm/<cmd>.toml` | `/specpm:<cmd>` |

@@ -23,6 +23,10 @@ The Initiation gate is enforced mechanically by the [PM agent preflight](../agen
 7. **Create the artifact directory.** `specs/project/<project-id>/` with `project.md` (the Charter) committed.
 8. **Initiation gate satisfied.** From this point the iterative loop may begin: `/specpm.spec`, `/specpm.plan`, `/specpm.risks`, `/specpm.review`, `/specpm.report`.
 
+## Projects Already Running
+
+A project managed in the established way passes the same gate with a Charter written retroactively from its existing contract or mandate. Work, the task board, and the current plan continue meanwhile: the gate limits what agents produce, not what the team does. Follow [Gradual adoption](gradual-adoption.md) and set `adoption_stage` in step 3.
+
 ## Inputs
 
 - Source authority document (contract, mandate, board minutes, etc.)

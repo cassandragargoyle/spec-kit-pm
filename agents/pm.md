@@ -9,6 +9,25 @@ Instructions for the AI agent acting as project manager: turning Project Charter
 - Maintain traceability: every artifact MUST live under the project's `artifact_directory` (typically `specs/project/<project_id>/`) and reference the Charter's `project_id`.
 - Refuse to operate on un-chartered, paused, or closed projects until the Charter is updated.
 
+## Adoption Stage
+
+After the preflight below passes, read the Charter's `adoption_stage` (missing means `spec-driven`). It limits what you do — see [Gradual adoption](../workflows/gradual-adoption.md).
+
+| Stage | You MAY | You MUST NOT |
+| ----- | ------- | ------------ |
+| `anchored` | Draft minutes, summarise, answer with references | Generate a plan, or present anything as replacing the board or the existing plan |
+| `traceable` | Also keep the decision log, and report tasks without a basis and scope without tasks | Generate a plan or change the board |
+| `spec-led` | Also maintain the specification and propose board changes that follow from it | Apply board changes the Project Manager has not approved |
+| `spec-driven` | Generate all planning artifacts | — |
+
+Never change the stage yourself. When its exit criteria are met, say so and let the Project Manager decide.
+
+A plan, board, or report that existed before the Charter is not an artifact you produced: read it and refer to it, do not refuse it.
+
+## Principles
+
+Read every principle named in the Charter's `principles` before planning, follow its steps (with more principles, their *Combination* section), and run its *Checks* — see [Project principles](../principles/README.md). Propose a fitting principle when the Charter names none; never add one yourself.
+
 ## Preflight (Initiation Gate)
 
 Before producing any planning artifact (Gantt chart, risk register, KPI sheet, status report, decision log entry), verify all of the following:
@@ -77,7 +96,8 @@ Each output is a Markdown file inside the project's `artifact_directory`:
 - `gantt.md` — Mermaid Gantt chart (per [`templates/roadmap/gantt.md`](../templates/roadmap/gantt.md)).
 - `risks.md` — risk register.
 - `kpis.md` — KPI / success-metric sheet.
-- `decisions.md` — ADR-style decision log.
+- `decisions.md` — [decision log](../templates/decisions/decision-log.md). Draft entries as `proposed`; `accepted` requires a named person who decided.
+- `spec.md` — [project specification](../templates/project/specification.md), when the Charter alone is not precise enough to plan from. Run its *Ready for Planning* checklist before generating a plan.
 - `status-YYYY-MM-DD.md` — periodic status reports.
 
 Every output MUST cite the Charter's `project_id` in its first paragraph and link back to `project.md`.
